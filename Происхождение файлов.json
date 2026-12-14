@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-14",
+  "source_commit": "52891e491bfe42a0596d22c47a1bc9c6835a0178",
+  "scope": "Full tracked src at source_commit, two runners, test helper, geography catalogs, nine test files; no history or runtime data",
+  "files": [
+    {
+      "path": "data/location_catalog/israel_locations.json",
+      "sha256": "2f39bedecb212adfa4901a8439d29313a35f9366066dcde638cfe466b7b8e6c1",
+      "bytes": 147252
+    },
+    {
+      "path": "data/location_catalog/official_localities.json",
+      "sha256": "69cc97022b9df08ef09954908119309fc26fe5e30a37104ca067edc2c11a377d",
+      "bytes": 132614
+    },
+    {
+      "path": "requirements.txt",
+      "sha256": "4ea35fd99a155ec7e205f6f54d5dc1f7fad3210757f85b42d976f09073cade10",
+      "bytes": 134,
+      "original_sha256": "9555ba249a833dbd7bd30a594303ce73bbb56743d363a2e3a9e9481d6309dc19",
+      "change": "Review-only core dependencies; optional adapters separated"
+    },
+    {
+      "path": "scripts/poll_komo_once.py",
+      "sha256": "630b0580302bf884ac81d7842d6c0bbad66683b1ce0d106eba7dcfc4d553b059",
+      "bytes": 4615
+    },
+    {
+      "path": "scripts/repair_search_requirements.py",
+      "sha256": "91446d4c3c8b2eb01c77eaf4c06e1bc149348cab5c962d11d1e2979eac49e0b8",
+      "bytes": 4011
+    },
+    {
+      "path": "scripts/run_bot.py",
+      "sha256": "465dfcac57fe051c5ac2bedd1abe2b8c43fe568f3cc92eac069d959c6b96e1a9",
+      "bytes": 1372
+    },
+    {
+      "path": "src/diracle/__init__.py",
+      "sha256": "5fad6f8e5a58456f06f3a5b2140550389d5d4917d4450323d7688d31cebf62d2",
+      "bytes": 347
+    },
+    {
+      "path": "src/olly/__init__.py",
+      "sha256": "48fb36acf6d2e30a70880b192698cb98e93532d7475d91a3c74e6d6f9c58bfa7",
+      "bytes": 25
+    },
+    {
+      "path": "src/olly/auto_heal.py",
+      "sha256": "a784bea9e4ff443df49f462db2acbcc76f9829fbb8146f733ff834bff72e6cb4",
+      "bytes": 6226
+    },
+    {
+      "path": "src/olly/bot.py",
+      "sha256": "8dc5b7dbfc1ee92b76726f552533ceddb3defaf83e915c10882e9154c31b49d2",
+      "bytes": 185019
+    },
+    {
+      "path": "src/olly/config.py",
+      "sha256": "91bd0af8773e6dad45d8d767580be861973c540830a2202ec988e6b5824b128c",
+      "bytes": 13068
+    },
+    {
+      "path": "src/olly/costs.py",
+      "sha256": "5b2c12196550fc1d9fbf836d5c264123e7757a8ad10095e46912591fc1b3dfed",
+      "bytes": 18964
+    },
+    {
+      "path": "src/olly/datetime_utils.py",
+      "sha256": "1b74679f11a09b32d6d4c97abdbdfda86ecd4fb066c26d760547ce7059b231d4",
+      "bytes": 1218
+    },
+    {
+      "path": "src/olly/db.py",
+      "sha256": "566c119c97624d9a5c75d20f725651af6e8d9c2aed56a766074e2a9cc7431284",
+      "bytes": 110812
+    },
+    {
+      "path": "src/olly/delivery.py",
+      "sha256": "1e06f7c5bcbf72179cfaa460e346e17c8291d1634af7fd213059db25d8415e9b",
+      "bytes": 6898
+    },
+    {
+      "path": "src/olly/focused_scan.py",
+      "sha256": "414d04c7ee7abf9a8f6f342d02fc868ade59a1f1f1859e375b11f77d4c3a8230",
+      "bytes": 6039
+    },
+    {
+      "path": "src/olly/formatting.py",
+      "sha256": "f62202c55d710412a8c73b30c249979ef97ad6aa342cb5e94b1df9dccddb8307",
+      "bytes": 43154
+    },
+    {
+      "path": "src/olly/health.py",
+      "sha256": "43c59026df3adcdce6f0fc6a037251d1ddb1834dcf70bc22915a8c66c2540ce3",
+      "bytes": 31973
+    },
+    {
+      "path": "src/olly/launch_cities.py",
+      "sha256": "23719070018658f5d0a1457b218a54e291126e14ebe450049d49f0c5cb279af7",
+      "bytes": 1377
+    },
+    {
+      "path": "src/olly/listing_conditions.py",
+      "sha256": "97f9543f3b11b7c8375d2bdb1bfb528cbf920acf006491f4eaf37a6b93b0617d",
+      "bytes": 10093
+    },
+    {
+      "path": "src/olly/llm.py",
+      "sha256": "e145a2b5cb456df9d6ea7bc1bbd498e8b200cffa596cee3fd25125b095091470",
+      "bytes": 43273
+    },
+    {
+      "path": "src/olly/location_collection.py",
+      "sha256": "1231685fa9d0824086510e051d352628640feecd0ac4745183a8c0bc8b86c646",
+      "bytes": 12537
+    },
+    {
+      "path": "src/olly/location_normalization.py",
+      "sha256": "aa9712d8a729be0bf1892760e83082721cf1a5a845f983cebdf8ed03a854bed7",
+      "bytes": 14328
+    },
+    {
+      "path": "src/olly/location_scope.py",
+      "sha256": "2830650531071f1558d20f84444d8a0d10701fac47a356aa148e739bd01fbb95",
+      "bytes": 13194
+    },
+    {
+      "path": "src/olly/matcher.py",
+      "sha256": "c29bc9bfdcf31b940c0e043c0bb5750dd77c0b21d913775a2a2f319755d25281",
+      "bytes": 49100
+    },
+    {
+      "path": "src/olly/models.py",
+      "sha256": "cf260b38699af9c0fd23c66f94aec1aafa7f57876cea11fc3e3c1a9bc1d528c1",
+      "bytes": 7243
+    },
+    {
+      "path": "src/olly/nearby_locations.py",
+      "sha256": "7ff6862a2e01d8d45de53bdd3dd44caf2b74b30594ddad9fb2b97431b35d29b0",
+      "bytes": 255
+    },
+    {
+      "path": "src/olly/normalization.py",
+      "sha256": "4f262422d0065804b14e45e3d87259b35a87467866e2eb17b7ade10093d95003",
+      "bytes": 10863
+    },
+    {
+      "path": "src/olly/parsing.py",
+      "sha256": "dbee9f9b468a9dbcb5c957928cb36f5d20f8c5b6f77246e0ed3fddcb8ee46dde",
+      "bytes": 48833
+    },
+    {
+      "path": "src/olly/photos.py",
+      "sha256": "54a77dc497a3a2bd80eccc44c2c4e38aa0ff203dfe614feedbd9493d6bfb502a",
+      "bytes": 3534
+    },
+    {
+      "path": "src/olly/place_catalog.py",
+      "sha256": "2b02f629f2edc279328ccac296d332eb3e93ecd16add682e6611165d99791ac5",
+      "bytes": 17552
+    },
+    {
+      "path": "src/olly/poller.py",
+      "sha256": "6ff8dfb1dee616143d3573b2d445d2d2720e383c891fd84d839708464dcb70c0",
+      "bytes": 110943
+    },
+    {
+      "path": "src/olly/product_metrics.py",
+      "sha256": "1a886b1580e7db128c46100f6344f37476e9c4e7028bce4919c99325aa7e767a",
+      "bytes": 7104
+    },
+    {
+      "path": "src/olly/pulse.py",
+      "sha256": "3d6464852432e7f26c85383f6e55c03725bb40078b3251eec83c6024417ff00f",
+      "bytes": 35295
+    },
+    {
+      "path": "src/olly/quality_baseline.py",
+      "sha256": "40ae2c1ae99468be8c1a9770182fd72d15e8f0705822cdd8519680bc11e86747",
+      "bytes": 5071
+    },
+    {
+      "path": "src/olly/query_requirements.py",
+      "sha256": "bc60d7e124bfb6e9d8da1b9862930a15f919bde5e68abdf0822c7da65cc64ac9",
+      "bytes": 8187
+    },
+    {
+      "path": "src/olly/renewal.py",
+      "sha256": "95558648b2de6abf9006214ce64bd6fc53a0946b90a39450e9da6989846d6a25",
+      "bytes": 7313
+    },
+    {
+      "path": "src/olly/safe_media.py",
+      "sha256": "a5d9a785767f5f67cf257d7f9491b5aa151740a48a8240bddcb1d36771aa072b",
+      "bytes": 4620
+    },
+    {
+      "path": "src/olly/search_contract.py",
+      "sha256": "4def9a3d35fa5a49f2515e24ed0506348e6bc2a4c54d1588797d1afbda61b338",
+      "bytes": 11749
+    },
+    {
+      "path": "src/olly/search_flow.py",
+      "sha256": "4ce1cb7b6dc86592efb4455a9d67a50350d6fbfc94aabc1c13703264a6d0be61",
+      "bytes": 28609
+    },
+    {
+      "path": "src/olly/source_demand.py",
+      "sha256": "8b4c63252cbb57535ca3fc32fb3ff374005235ce029a24cfd3c21b44d3b1903d",
+      "bytes": 3438
+    },
+    {
+      "path": "src/olly/source_quality.py",
+      "sha256": "26246cb74359aafc11567250f73d89cd4b6c89dede616ccab6f9bc2902a82470",
+      "bytes": 20610
+    },
+    {
+      "path": "src/olly/sources/__init__.py",
+      "sha256": "cc6277f0988ce52dc37ba09e5f75b101a01ef7c0f2ee6e872f1b202266bf3c67",
+      "bytes": 6624
+    },
+    {
+      "path": "src/olly/sources/ad.py",
+      "sha256": "97d6b2519f57813c7f7cb744812f7fb1ec25572dccc83851cba64789dabdcafb",
+      "bytes": 13291
+    },
+    {
+      "path": "src/olly/sources/base.py",
+      "sha256": "e156137569758a7c13766309997d88ce2af567d0a3d5422760003f16903359e3",
+      "bytes": 269
+    },
+    {
+      "path": "src/olly/sources/facebook_csv.py",
+      "sha256": "6ea4e90869c946ceb53608f72b1e3fcb6d2e1f758aa31c46e85a37698a86ebe6",
+      "bytes": 6210
+    },
+    {
+      "path": "src/olly/sources/forage_json.py",
+      "sha256": "df0fa88a1fc87846791e1ac17619b1a06288722253309d443209049f0445ac5b",
+      "bytes": 18339
+    },
+    {
+      "path": "src/olly/sources/homeless.py",
+      "sha256": "9162a3668aeba62a07c9849d67b56b32965609ecffde281631ba140f43223609",
+      "bytes": 10531
+    },
+    {
+      "path": "src/olly/sources/komo.py",
+      "sha256": "9b07373e857c28d7571b5ffc2880319df0af9d03b6be9d979d268e170de0187b",
+      "bytes": 19860
+    },
+    {
+      "path": "src/olly/sources/onmap.py",
+      "sha256": "a3f11fbe75d5f4c123b58f7d07e782a67bc0f11dd995e1ad2a0ef87f70dd270c",
+      "bytes": 11872
+    },
+    {
+      "path": "src/olly/sources/realta.py",
+      "sha256": "62a8f7c32b8631f52d4f032835ea7203682a795a4ad58b34dd5503529654ae28",
+      "bytes": 30549
+    },
+    {
+      "path": "src/olly/sources/telegram.py",
+      "sha256": "110bbf10efcb49e095ea4fbe371ceb63aae496641ed1021af0f25afa5b4324f1",
+      "bytes": 25749
+    },
+    {
+      "path": "src/olly/sources/yad2.py",
+      "sha256": "eb6c8a1ca093e6841dccabf188eab0e3e8d964948ecc0e0a00b4dad06654b0bd",
+      "bytes": 10295
+    },
+    {
+      "path": "src/olly/sources/yad2_apify.py",
+      "sha256": "d9250bcfbab35f91948884f1caffa806ca99b732d24130fe6a7948c58739088a",
+      "bytes": 9330
+    },
+    {
+      "path": "src/olly/sources/yad2_json.py",
+      "sha256": "5ab45c0811c770c1e48baed2b17f14a8b8fd1078a890a9ebe3fd30ee3fc5a905",
+      "bytes": 16140
+    },
+    {
+      "path": "src/olly/sources/yad2_playwright.py",
+      "sha256": "19779b824cbc11f2385ea20be5539534eed2bcdbba58260eadc4c9d2383a2eea",
+      "bytes": 16299
+    },
+    {
+      "path": "src/olly/subscriptions.py",
+      "sha256": "0b39d27e0deff3b3382a081cf600fedfba0aa58368fa03701c30edb96cf83a58",
+      "bytes": 3001
+    },
+    {
+      "path": "src/olly/update_processor.py",
+      "sha256": "06b8a6f5e76d31e2b072f7bb1375f54edc9d72fe1011ca5e4993906e821a5764",
+      "bytes": 995
+    },
+    {
+      "path": "src/olly/yad2_demand.py",
+      "sha256": "d4cd25697e5441be61b835bae5ba1ddcb12787fcde6c3d8573cacd4b43854189",
+      "bytes": 7721
+    },
+    {
+      "path": "tests/test_listing_conditions.py",
+      "sha256": "3155abdcfefd55c4926f75416d020088811fe6e22398a604a7e0efeec826186c",
+      "bytes": 6099
+    },
+    {
+      "path": "tests/test_location_normalization.py",
+      "sha256": "0a7ed3d8cb5952dd48a258753152c8bec75229bb425d09b546f0b844cee43425",
+      "bytes": 32912
+    },
+    {
+      "path": "tests/test_parsing.py",
+      "sha256": "702a16ee899958a4bf76ba63cef153e2318367178fd2958f672ba96cc006d08b",
+      "bytes": 10795
+    },
+    {
+      "path": "tests/test_poller_stale_dedup.py",
+      "sha256": "e1b0b5874bb39843b7a6d7114b23058c0225b3edec8b2ab203ae58d8fd1a5f2a",
+      "bytes": 6488
+    },
+    {
+      "path": "tests/test_preferred_locations.py",
+      "sha256": "f7ab76a7f4d83487262321e31b233fb194dd3349f422139de45a41be8a2a84aa",
+      "bytes": 8461
+    },
+    {
+      "path": "tests/test_query_requirements.py",
+      "sha256": "e97eeabb85fd68c5049fe62c048efe81d99ec58e3a0aba884d75ae72432b1a29",
+      "bytes": 9165
+    },
+    {
+      "path": "tests/test_search_flow.py",
+      "sha256": "bd5052c3e10fcaf72ca7f1f4641afef6046c53b9ffe7f6c6764762c91f553901",
+      "bytes": 5843
+    },
+    {
+      "path": "tests/test_security_room_filters.py",
+      "sha256": "a9ff324bca88d6bd415244ee5e63f3816a06b668ff2287ec2b18c8340e100704",
+      "bytes": 26086
+    },
+    {
+      "path": "tests/test_unified_delivery.py",
+      "sha256": "0533ed8e6804089e00b72f881cd2cb62d9498be74db3aaf37310b4dc4e42b810",
+      "bytes": 74830
+    }
+  ],
+  "packaging_changes": [
+    "README.md",
+    ".env.example",
+    ".gitignore",
+    "requirements.txt",
+    "requirements-optional.txt",
+    ".github/workflows/check.yml"
+  ]
+}

@@ -1,0 +1,3 @@
+# Only for corresponding source adapters; not required for the local review tests.
+playwright==1.59.0
+telethon==1.40.0

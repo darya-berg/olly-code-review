@@ -1,0 +1,3763 @@
+{
+    "cities": [
+        {
+            "id": "tel_aviv_yafo",
+            "display": "Тель-Авив",
+            "aliases": [
+                "ta",
+                "tlv",
+                "tel aviv",
+                "tel-aviv",
+                "tel aviv yafo",
+                "tel aviv-yafo",
+                "тель-авив",
+                "тель авив",
+                "тель-авиве",
+                "тель авиве",
+                "та",
+                "תל אביב",
+                "תל אביב יפו",
+                "тельавив",
+                "тель-авива",
+                "тель авива",
+                "тельавива",
+                "тельавиве",
+                "тельавиву",
+                "тел авив",
+                "телавив",
+                "телавива",
+                "телавиве",
+                "телавиву",
+                "тель-авиву",
+                "тель авиву"
+            ],
+            "districts": [
+                {
+                    "id": "north_tel_aviv",
+                    "display": "Северный Тель-Авив",
+                    "aliases": [
+                        "north tel aviv",
+                        "northern tel aviv",
+                        "северный тель авив",
+                        "север тель авива",
+                        "север та",
+                        "צפון תל אביב",
+                        "תל אביב צפון"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "old_north",
+                            "display": "Старый Север",
+                            "aliases": [
+                                "old north",
+                                "arlozorov / dizengoff",
+                                "arlozorov street next to dizengoff",
+                                "nordau / ben yehuda",
+                                "frishman street",
+                                "frishman tower",
+                                "sokolov st",
+                                "dizengoff",
+                                "dizengoff street",
+                                "улица дизенгоф",
+                                "ул. дизенгоф",
+                                "דיזנגוף",
+                                "הצפון הישן",
+                                "הצפון הישן - צפון",
+                                "הצפון הישן - דרום",
+                                "старый север"
+                            ]
+                        },
+                        {
+                            "id": "new_north",
+                            "display": "Новый Север",
+                            "aliases": [
+                                "new north",
+                                "הצפון החדש",
+                                "הצפון החדש - צפון",
+                                "הצפון החדש - דרום",
+                                "הצפון החדש - כיכר המדינה",
+                                "новый север"
+                            ]
+                        },
+                        {
+                            "id": "ramat_aviv",
+                            "display": "Рамат-Авив",
+                            "aliases": [
+                                "ramat aviv",
+                                "רמת אביב",
+                                "רמת אביב ג",
+                                "רמת אביב ג'",
+                                "רמת אביב החדשה",
+                                "рамат авив"
+                            ]
+                        },
+                        {
+                            "id": "tzahala",
+                            "display": "Цахала",
+                            "aliases": [
+                                "tzahala",
+                                "צהלה",
+                                "גני צהלה",
+                                "רמות צהלה",
+                                "цахала"
+                            ]
+                        },
+                        {
+                            "id": "tel_baruch",
+                            "display": "Тель-Барух",
+                            "aliases": [
+                                "tel baruch",
+                                "תל ברוך",
+                                "תל ברוך צפון",
+                                "тель барух"
+                            ]
+                        },
+                        {
+                            "id": "maoz_aviv",
+                            "display": "Маоз-Авив",
+                            "aliases": [
+                                "maoz aviv",
+                                "מעוז אביב",
+                                "маоз авив"
+                            ]
+                        },
+                        {
+                            "id": "neot_afeka",
+                            "display": "Неот-Афека",
+                            "aliases": [
+                                "neot afeka",
+                                "נאות אפקה",
+                                "נאות אפקה ב",
+                                "נאות אפקה ב'",
+                                "неот афека"
+                            ]
+                        },
+                        {
+                            "id": "hadar_yosef",
+                            "display": "Хадар-Йосеф",
+                            "aliases": [
+                                "hadar yosef",
+                                "הדר יוסף",
+                                "хадар йосеф"
+                            ]
+                        },
+                        {
+                            "id": "neve_sharet",
+                            "display": "Неве-Шарет",
+                            "aliases": [
+                                "neve sharet",
+                                "נווה שרת",
+                                "неве шарет"
+                            ]
+                        },
+                        {
+                            "id": "hagush_hagadol",
+                            "display": "Ха-Гуш-ха-Гадоль",
+                            "aliases": [
+                                "hagush hagadol",
+                                "הגוש הגדול"
+                            ]
+                        },
+                        {
+                            "id": "neve_avivim",
+                            "display": "Неве-Авивим",
+                            "aliases": [
+                                "neve avivim",
+                                "נווה אביבים",
+                                "נוה אביבים",
+                                "неве авивим"
+                            ]
+                        },
+                        {
+                            "id": "azorei_chen",
+                            "display": "Азурей-Хен",
+                            "aliases": [
+                                "azorei chen",
+                                "azorei hen",
+                                "אזורי חן",
+                                "גימל החדשה",
+                                "gimel hadasha",
+                                "gimmel hadasha",
+                                "азурей хен"
+                            ]
+                        },
+                        {
+                            "id": "kochav_hatzafon",
+                            "display": "Кохав-ха-Цафон",
+                            "aliases": [
+                                "kochav hatzafon",
+                                "kokhav hatsafon",
+                                "כוכב הצפון",
+                                "кохав ха цафон"
+                            ]
+                        },
+                        {
+                            "id": "hamishtala",
+                            "display": "Ха-Миштала",
+                            "aliases": [
+                                "hamishtala",
+                                "ha mishtala",
+                                "המשתלה",
+                                "ха миштала"
+                            ]
+                        },
+                        {
+                            "id": "lamed",
+                            "display": "Ламед",
+                            "aliases": [
+                                "lamed",
+                                "תכנית ל",
+                                "תוכנית ל",
+                                "למד",
+                                "ламед"
+                            ]
+                        },
+                        {
+                            "id": "shikun_dan",
+                            "display": "Шикун-Дан",
+                            "aliases": [
+                                "shikun dan",
+                                "שיכון דן",
+                                "neve dan",
+                                "נווה דן",
+                                "נווה דן שיכון דן",
+                                "шикун дан"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "central_tel_aviv",
+                    "display": "Центр Тель-Авива",
+                    "aliases": [
+                        "central tel aviv",
+                        "center tel aviv",
+                        "центр тель авива",
+                        "центр тель авив",
+                        "центр та",
+                        "тель авив центр",
+                        "тель-авив центр",
+                        "тель авив центральные районы",
+                        "тель-авив центральные районы",
+                        "тель авив: центральные районы",
+                        "тель-авив: центральные районы",
+                        "центральные районы тель авива",
+                        "центральные районы тель-авива",
+                        "מרכז תל אביב"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "lev_tel_aviv",
+                            "display": "Лев-Тель-Авив",
+                            "aliases": [
+                                "lev tel aviv",
+                                "heart of tel aviv",
+                                "heart of the city",
+                                "rothschild boulevard",
+                                "nahalat binyamin",
+                                "nahalat binyamin street",
+                                "dizengoff center",
+                                "ben zion st",
+                                "ben zion street",
+                                "gan meir",
+                                "bilu street",
+                                "billu street",
+                                "mazzeh",
+                                "mazaeh",
+                                "בלב העיר",
+                                "שדרות רוטשילד",
+                                "נחלת בנימין",
+                                "דיזנגוף סנטר",
+                                "גן מאיר",
+                                "לב תל אביב",
+                                "לב העיר צפון",
+                                "лев тель авив"
+                            ]
+                        },
+                        {
+                            "id": "florentin",
+                            "display": "Флорентин",
+                            "aliases": [
+                                "florentin",
+                                "פלורנטין",
+                                "флорентин",
+                                "флорентине"
+                            ]
+                        },
+                        {
+                            "id": "neve_tzedek",
+                            "display": "Неве-Цедек",
+                            "aliases": [
+                                "neve tzedek",
+                                "נווה צדק",
+                                "נוה צדק",
+                                "неве цедек",
+                                "неве-цедек",
+                                "неве цедеке"
+                            ]
+                        },
+                        {
+                            "id": "kerem_hateimanim",
+                            "display": "Керем-ха-Тейманим",
+                            "aliases": [
+                                "kerem hateimanim",
+                                "kerem ha teimanim",
+                                "kerem ha'teimanim",
+                                "kerem ha’teimanim",
+                                "kerem hateymanim",
+                                "kerem ha teymanim",
+                                "kerem hayemen",
+                                "kerem hateimani",
+                                "carmel market",
+                                "shuk hacarmel",
+                                "כרם התימנים",
+                                "שוק הכרמל",
+                                "керем ха тейманим",
+                                "керем тейманим",
+                                "керем тайманим",
+                                "керем ха тайманим",
+                                "керем а тейманим",
+                                "керем ха-теиманим",
+                                "керем"
+                            ]
+                        },
+                        {
+                            "id": "montefiore",
+                            "display": "Монтефиоре",
+                            "aliases": [
+                                "montefiore",
+                                "montefiori",
+                                "montifiore",
+                                "montefiori 27",
+                                "מונטיפיורי",
+                                "монтефиоре"
+                            ]
+                        },
+                        {
+                            "id": "ganei_sarona",
+                            "display": "Ганей-Сарона",
+                            "aliases": [
+                                "ganei sarona",
+                                "gindi tlv",
+                                "da vinci tel aviv",
+                                "גני שרונה",
+                                "גינדי tlv"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_hamemshala",
+                            "display": "Кирьят-ха-Мемшала",
+                            "aliases": [
+                                "kiryat hamemshala",
+                                "קרית הממשלה",
+                                "קריית הממשלה"
+                            ]
+                        },
+                        {
+                            "id": "bavli",
+                            "display": "Бавли",
+                            "aliases": [
+                                "bavli",
+                                "בבלי",
+                                "бавли"
+                            ]
+                        },
+                        {
+                            "id": "park_tzameret",
+                            "display": "Парк-Цамерет",
+                            "aliases": [
+                                "park tzameret",
+                                "park tzmrat",
+                                "park tzameret neighborhood",
+                                "פארק צמרת",
+                                "צמרות איילון",
+                                "парк цамерет"
+                            ]
+                        },
+                        {
+                            "id": "nachalat_yitzhak",
+                            "display": "Нахалат-Ицхак",
+                            "aliases": [
+                                "nachalat yitzhak",
+                                "נחלת יצחק",
+                                "нахалат ицхак"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "east_south_tel_aviv",
+                    "display": "Юго-восточный Тель-Авив",
+                    "aliases": [
+                        "south east tel aviv",
+                        "southeast tel aviv",
+                        "юго-восточный тель авив",
+                        "דרום מזרח תל אביב"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "hatikva",
+                            "display": "Ха-Тиква",
+                            "aliases": [
+                                "hatikva",
+                                "התקוה",
+                                "התקווה",
+                                "ха тиква"
+                            ]
+                        },
+                        {
+                            "id": "yad_eliyahu",
+                            "display": "Яд-Элиягу",
+                            "aliases": [
+                                "yad eliyahu",
+                                "יד אליהו",
+                                "яд элиягу",
+                                "яд элияху"
+                            ]
+                        },
+                        {
+                            "id": "bizzaron",
+                            "display": "Бицарон",
+                            "aliases": [
+                                "batzaron",
+                                "bizzaron",
+                                "ביצרון",
+                                "ביצרון ורמת ישראל",
+                                "бицарон"
+                            ]
+                        },
+                        {
+                            "id": "ramat_hatayasim",
+                            "display": "Рамат-ха-Таясим",
+                            "aliases": [
+                                "ramat hatayasim",
+                                "רמת הטייסים",
+                                "рамат ха таясим"
+                            ]
+                        },
+                        {
+                            "id": "kfir",
+                            "display": "Кфир",
+                            "aliases": [
+                                "kfir",
+                                "כפיר",
+                                "נווה כפיר",
+                                "кфир"
+                            ]
+                        },
+                        {
+                            "id": "neve_ofer",
+                            "display": "Неве-Офер",
+                            "aliases": [
+                                "neve ofer",
+                                "נווה עופר",
+                                "תל כביר",
+                                "неве офер"
+                            ]
+                        },
+                        {
+                            "id": "neve_hen",
+                            "display": "Неве-Хен",
+                            "aliases": [
+                                "neve chen",
+                                "נווה חן",
+                                "неве хен"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_shalom",
+                            "display": "Кирьят-Шалом",
+                            "aliases": [
+                                "kiryat shalom",
+                                "קרית שלום",
+                                "קריית שלום",
+                                "кирьят шалом"
+                            ]
+                        },
+                        {
+                            "id": "ezra",
+                            "display": "Эзра",
+                            "aliases": [
+                                "ezra",
+                                "עזרא",
+                                "הארגזים",
+                                "аргазим",
+                                "argazim",
+                                "эзра"
+                            ]
+                        },
+                        {
+                            "id": "shapira",
+                            "display": "Шапира",
+                            "aliases": [
+                                "shapira",
+                                "shapiro",
+                                "shapira neighborhood",
+                                "שפירא",
+                                "שכונת שפירא",
+                                "шапира",
+                                "шапиро"
+                            ]
+                        },
+                        {
+                            "id": "nir_aviv",
+                            "display": "Нир-Авив",
+                            "aliases": [
+                                "nir aviv",
+                                "ניר אביב"
+                            ]
+                        },
+                        {
+                            "id": "neve_shaanan_tel_aviv",
+                            "display": "Неве-Шаанан",
+                            "aliases": [
+                                "neve shaanan tel aviv",
+                                "neve shanan tel aviv",
+                                "neve shanan",
+                                "נווה שאנן תל אביב",
+                                "נווה שאנן",
+                                "неве шаанан тель авив"
+                            ]
+                        },
+                        {
+                            "id": "kfar_shalem",
+                            "display": "Кфар-Шалем",
+                            "aliases": [
+                                "kfar shalem",
+                                "כפר שלם",
+                                "кфар шалем"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "yafo",
+                    "display": "Яффо",
+                    "aliases": [
+                        "yafo",
+                        "jaffa",
+                        "יפו",
+                        "яффо",
+                        "яффа"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "north_yafo",
+                            "display": "Северная Яффо",
+                            "aliases": [
+                                "north yafo",
+                                "צפון יפו",
+                                "северная яффо"
+                            ]
+                        },
+                        {
+                            "id": "ajami",
+                            "display": "Аджами",
+                            "aliases": [
+                                "ajami",
+                                "agami",
+                                "עג'מי",
+                                "גבעת העליה",
+                                "аджами"
+                            ]
+                        },
+                        {
+                            "id": "givat_herzl",
+                            "display": "Гиват-Герцль",
+                            "aliases": [
+                                "givat herzl",
+                                "גבעת הרצל",
+                                "гиват герцль"
+                            ]
+                        },
+                        {
+                            "id": "tzahalon",
+                            "display": "Цахалон",
+                            "aliases": [
+                                "tzahalon",
+                                "צהלון"
+                            ]
+                        },
+                        {
+                            "id": "yafo_d",
+                            "display": "Яффо Д",
+                            "aliases": [
+                                "yafo d",
+                                "jaffa d",
+                                "יפו ד",
+                                "יפו ד'",
+                                "גבעת התמרים",
+                                "givat hatmarim",
+                                "яффо д"
+                            ]
+                        },
+                        {
+                            "id": "neve_golan",
+                            "display": "Неве-Голан",
+                            "aliases": [
+                                "neve golan",
+                                "נווה גולן",
+                                "נווה גולן יפו ג",
+                                "неве голан"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "haifa",
+            "display": "Хайфа",
+            "aliases": [
+                "haifa",
+                "хайфа",
+                "хайфе",
+                "хайфу",
+                "хайфы",
+                "חיפה",
+                "хацфа",
+                "хацфе"
+            ],
+            "districts": [
+                {
+                    "id": "haifa_carmel",
+                    "display": "Кармель",
+                    "aliases": [
+                        "haifa carmel",
+                        "carmel haifa",
+                        "кармель хайфа",
+                        "כרמל חיפה",
+                        "north carmel",
+                        "northern carmel",
+                        "carmel north"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "merkaz_hacarmel",
+                            "display": "Мерказ-ха-Кармель",
+                            "aliases": [
+                                "merkaz hacarmel",
+                                "merkaz ha carmel",
+                                "central carmel",
+                                "מרכז הכרמל",
+                                "мерказ ха кармель",
+                                "центр кармеля"
+                            ]
+                        },
+                        {
+                            "id": "carmeliya",
+                            "display": "Кармелия",
+                            "aliases": [
+                                "carmeliya",
+                                "carmelia",
+                                "כרמליה",
+                                "кармелия"
+                            ]
+                        },
+                        {
+                            "id": "ahuza",
+                            "display": "Ахуза",
+                            "aliases": [
+                                "ahuza",
+                                "אחוזה",
+                                "אחוזת שמואל",
+                                "ахуза"
+                            ]
+                        },
+                        {
+                            "id": "ramat_eshkol_haifa",
+                            "display": "Рамат-Эшколь",
+                            "aliases": [
+                                "ramat eshkol haifa",
+                                "רמת אשכול חיפה",
+                                "רמת אשכול",
+                                "рамат эшколь хайфа"
+                            ]
+                        },
+                        {
+                            "id": "kabvir",
+                            "display": "Кабабир",
+                            "aliases": [
+                                "kabvir",
+                                "kababeer",
+                                "כבאביר",
+                                "кабабир"
+                            ]
+                        },
+                        {
+                            "id": "french_carmel",
+                            "display": "Французский Кармель",
+                            "aliases": [
+                                "french carmel",
+                                "הכרמל הצרפתי",
+                                "кармель царфати",
+                                "французский кармель"
+                            ]
+                        },
+                        {
+                            "id": "denya",
+                            "display": "Дения",
+                            "aliases": [
+                                "denya",
+                                "denia",
+                                "דניה",
+                                "דניה חיפה",
+                                "дения"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "haifa_hadar",
+                    "display": "Адар",
+                    "aliases": [
+                        "hadar haifa",
+                        "hadar hacarmel",
+                        "adar haifa",
+                        "הדר הכרמל",
+                        "הדר חיפה",
+                        "адар хайфа",
+                        "район адар"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "hadar_hacarmel",
+                            "display": "Адар-ха-Кармель",
+                            "aliases": [
+                                "hadar hacarmel",
+                                "hadar ha carmel",
+                                "masada haifa",
+                                "hillel haifa",
+                                "barzilai haifa",
+                                "hermon haifa",
+                                "hess haifa",
+                                "haifa, ibn gabirol",
+                                "ibn gabirol haifa",
+                                "hashomer haifa",
+                                "nordau haifa",
+                                "bar giora haifa",
+                                "pevzner haifa",
+                                "bilu haifa",
+                                "הדר הכרמל",
+                                "מסדה חיפה",
+                                "הלל חיפה",
+                                "ברזילי חיפה",
+                                "הס חיפה",
+                                "אבן גבירול חיפה",
+                                "השומר חיפה",
+                                "נורדאו חיפה",
+                                "בר גיורא חיפה",
+                                "בילו חיפה",
+                                "פבזנר חיפה",
+                                "адар ха кармель",
+                                "улица масада",
+                                "улице масада",
+                                "улица гилель",
+                                "улица бялик",
+                                "бялик 5",
+                                "брезили 17",
+                                "ибн габироль",
+                                "ул певзнер",
+                                "улица билу"
+                            ]
+                        },
+                        {
+                            "id": "hadar_elyon",
+                            "display": "Верхний Адар",
+                            "aliases": [
+                                "hadar elyon",
+                                "upper hadar",
+                                "hadar a elyon",
+                                "hadar ha elyon",
+                                "melchet haifa",
+                                "tel hai haifa",
+                                "הדר עליון",
+                                "מלצ'ט חיפה",
+                                "תל חי חיפה",
+                                "верхний адар",
+                                "верхнем адаре",
+                                "мельчет",
+                                "тель-хай",
+                                "хадар а элион"
+                            ]
+                        },
+                        {
+                            "id": "wadis_haifa",
+                            "display": "Вади",
+                            "aliases": [
+                                "wadi nisnas",
+                                "wadi salib",
+                                "ואדי ניסנאס",
+                                "ואדי סאליב",
+                                "вади ниснас",
+                                "вади салиб"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "haifa_lower_city",
+                    "display": "Нижний город",
+                    "aliases": [
+                        "lower city haifa",
+                        "downtown haifa",
+                        "העיר התחתית",
+                        "нижний город хайфа"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "lower_city_haifa",
+                            "display": "Нижний город",
+                            "aliases": [
+                                "lower city",
+                                "downtown haifa",
+                                "haifa, nimri david",
+                                "nimri david haifa",
+                                "david nimri haifa",
+                                "haifa, abbas",
+                                "abbas haifa",
+                                "העיר התחתית",
+                                "דוד נמרי חיפה",
+                                "עבאס חיפה",
+                                "нижний город",
+                                "הנמל",
+                                "hanamal",
+                                "улица הנמל",
+                                "нахаль 42",
+                                "нахель 42",
+                                "נמל",
+                                "החשמל",
+                                "hachashmal",
+                                "ахашмаль",
+                                "ул. ахашмаль"
+                            ]
+                        },
+                        {
+                            "id": "german_colony_haifa",
+                            "display": "Немецкая колония",
+                            "aliases": [
+                                "german colony haifa",
+                                "המושבה הגרמנית",
+                                "немецкая колония хайфа"
+                            ]
+                        },
+                        {
+                            "id": "bat_galim",
+                            "display": "Бат-Галим",
+                            "aliases": [
+                                "bat galim",
+                                "בת גלים",
+                                "бат галим"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_eliezer",
+                            "display": "Кирьят-Элиэзер",
+                            "aliases": [
+                                "kiryat eliezer",
+                                "קרית אליעזר",
+                                "קריית אליעזר",
+                                "кирьят элиэзер",
+                                "רוטשילד 30",
+                                "rothschild haifa"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_eliyahu_haifa",
+                            "display": "Кирьят-Элиягу",
+                            "aliases": [
+                                "kiryat eliyahu haifa",
+                                "קרית אליהו",
+                                "קריית אליהו",
+                                "кирьят элиягу хайфа"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "haifa_west",
+                    "display": "Западная Хайфа",
+                    "aliases": [
+                        "west haifa",
+                        "western haifa",
+                        "מערב חיפה",
+                        "западная хайфа"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "neve_david",
+                            "display": "Неве-Давид",
+                            "aliases": [
+                                "neve david",
+                                "נווה דוד",
+                                "неве давид"
+                            ]
+                        },
+                        {
+                            "id": "neve_shaanan_haifa",
+                            "display": "Неве-Шаанан",
+                            "aliases": [
+                                "neve shaanan haifa",
+                                "neve shanan",
+                                "nave shaanan",
+                                "nave shanan",
+                                "hanita haifa",
+                                "khanita haifa",
+                                "yarden haifa",
+                                "yarden 44",
+                                "yizraelia",
+                                "yad labanim haifa",
+                                "mimon haifa",
+                                "נתיב חן",
+                                "חניתה חיפה",
+                                "ירדן חיפה",
+                                "יזרעאליה",
+                                "יד לבנים חיפה",
+                                "מימון חיפה",
+                                "נווה שאנן חיפה",
+                                "נווה שאנן",
+                                "неве шаанан хайфа",
+                                "נווהשאנאן",
+                                "наве-шаанан",
+                                "невешанане",
+                                "улица йорден",
+                                "йорден 44",
+                                "ханита 62",
+                                "tel amal",
+                                "תל עמל"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_sprinzak",
+                            "display": "Кирьят-Шпринцак",
+                            "aliases": [
+                                "kiryat sprinzak",
+                                "kiryat shprintsak",
+                                "kiryat shprintzak",
+                                "קרית שפרינצק",
+                                "קריית שפרינצק",
+                                "кирьят шпринцак"
+                            ]
+                        },
+                        {
+                            "id": "ein_hayam",
+                            "display": "Эйн-ха-Ям",
+                            "aliases": [
+                                "ein hayam",
+                                "ein ha yam",
+                                "עין הים",
+                                "эйн ха ям"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_haim_haifa",
+                            "display": "Кирьят-Хаим",
+                            "aliases": [
+                                "kiryat haim haifa",
+                                "kiryat hayim haifa",
+                                "kiryat haim west",
+                                "kiryat hayim west",
+                                "קרית חיים",
+                                "קריית חיים",
+                                "кирьят хаим хайфа"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "haifa_bay",
+                    "display": "Залив Хайфы",
+                    "aliases": [
+                        "haifa bay",
+                        "מפרץ חיפה",
+                        "залив хайфы"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "check_post",
+                            "display": "Чек-Пост",
+                            "aliases": [
+                                "check post",
+                                "צ'ק פוסט",
+                                "чек пост"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_shmuel_haifa",
+                            "display": "Кирьят-Шмуэль",
+                            "aliases": [
+                                "kiryat shmuel haifa",
+                                "קרית שמואל",
+                                "קריית שמואל",
+                                "кирьят шмуэль хайфа"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "ramat_gan",
+            "display": "Рамат-Ган",
+            "aliases": [
+                "ramat gan",
+                "ramat-gan",
+                "рг",
+                "rg",
+                "рамат ган",
+                "рамат-ган",
+                "раматган",
+                "רמת גן",
+                "рамат гане",
+                "рамат-гане",
+                "рамат гана",
+                "рамат-гана",
+                "рамат гану",
+                "рамат-гану",
+                "раматгане",
+                "раматгана",
+                "раматгану"
+            ],
+            "districts": [
+                {
+                    "id": "ramat_gan_center",
+                    "display": "Центр Рамат-Гана",
+                    "aliases": [
+                        "ramat gan center",
+                        "center ramat gan",
+                        "центр рамат гана",
+                        "מרכז רמת גן"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ramat_gan_city_center",
+                            "display": "Центр Рамат-Гана",
+                            "aliases": [
+                                "ramat gan city center",
+                                "downtown ramat gan",
+                                "ramat gan, city center b",
+                                "ramat gan, city center g",
+                                "מרכז העיר רמת גן",
+                                "центр рамат гана"
+                            ]
+                        },
+                        {
+                            "id": "bursa_ramat_gan",
+                            "display": "Бурса",
+                            "aliases": [
+                                "bursa ramat gan",
+                                "diamond exchange ramat gan",
+                                "מתחם הבורסה",
+                                "בורסה רמת גן",
+                                "бурса рамат ган",
+                                "habursa",
+                                "ha bursa",
+                                "the bursa",
+                                "bursa"
+                            ]
+                        },
+                        {
+                            "id": "nachalat_ganim",
+                            "display": "Нахалат-Ганим",
+                            "aliases": [
+                                "nachalat ganim",
+                                "נחלת גנים",
+                                "нахалат ганим"
+                            ]
+                        },
+                        {
+                            "id": "tel_binyamin",
+                            "display": "Тель-Биньямин",
+                            "aliases": [
+                                "tel binyamin",
+                                "תל בנימין",
+                                "тель биньямин"
+                            ]
+                        },
+                        {
+                            "id": "hillel_ramat_gan",
+                            "display": "Гилель",
+                            "aliases": [
+                                "hillel neighborhood",
+                                "hillel ramat gan",
+                                "שכונת הלל",
+                                "הלל רמת גן",
+                                "гилель",
+                                "гилель рамат ган",
+                                "hillel"
+                            ]
+                        },
+                        {
+                            "id": "ramat_yitzhak",
+                            "display": "Рамат-Ицхак",
+                            "aliases": [
+                                "ramat yitzhak",
+                                "ramat itzhak",
+                                "רמת יצחק",
+                                "рамат ицхак",
+                                "hagefen neighborhood",
+                                "ha gefen neighborhood",
+                                "hagefen",
+                                "ha gefen"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "north_ramat_gan",
+                    "display": "Северный Рамат-Ган",
+                    "aliases": [
+                        "north ramat gan",
+                        "northern ramat gan",
+                        "северный рамат ган",
+                        "צפון רמת גן"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "marom_nave",
+                            "display": "Маром-Наве",
+                            "aliases": [
+                                "marom nave",
+                                "marom naveh",
+                                "מרום נווה",
+                                "מרום נוה",
+                                "маром наве"
+                            ]
+                        },
+                        {
+                            "id": "ramat_hen",
+                            "display": "Рамат-Хен",
+                            "aliases": [
+                                "ramat chen",
+                                "ramat hen",
+                                "רמת חן",
+                                "рамат хен"
+                            ]
+                        },
+                        {
+                            "id": "shikun_vatikim",
+                            "display": "Шикун-Ватиким",
+                            "aliases": [
+                                "shikun vatikim",
+                                "שיכון ותיקים",
+                                "шикун ватиким"
+                            ]
+                        },
+                        {
+                            "id": "neve_yehoshua",
+                            "display": "Неве-Йегошуа",
+                            "aliases": [
+                                "neve yehoshua",
+                                "נווה יהושע",
+                                "неве йегошуа"
+                            ]
+                        },
+                        {
+                            "id": "neve_ram",
+                            "display": "Неве-Рам",
+                            "aliases": [
+                                "neve ram",
+                                "נווה רם",
+                                "неве рам"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_krinitzi",
+                            "display": "Кирьят-Криницы",
+                            "aliases": [
+                                "kiryat krinitzi",
+                                "קרית קריניצי",
+                                "קריית קריניצי",
+                                "кирьят криницы"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "south_east_ramat_gan",
+                    "display": "Юго-восточный Рамат-Ган",
+                    "aliases": [
+                        "south east ramat gan",
+                        "southeast ramat gan",
+                        "юго-восточный рамат ган",
+                        "דרום מזרח רמת גן"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ramat_efal",
+                            "display": "Рамат-Эфаль",
+                            "aliases": [
+                                "ramat efal",
+                                "רמת אפעל",
+                                "рамат эфаль"
+                            ]
+                        },
+                        {
+                            "id": "kfar_azr",
+                            "display": "Кфар-Азар",
+                            "aliases": [
+                                "kfar azr",
+                                "kfar azar",
+                                "כפר אזר",
+                                "кфар азар"
+                            ]
+                        },
+                        {
+                            "id": "tel_hashomer",
+                            "display": "Тель-ха-Шомер",
+                            "aliases": [
+                                "tel hashomer",
+                                "תל השומר",
+                                "тель ха шомер"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "givatayim",
+            "display": "Гиватаим",
+            "aliases": [
+                "givatayim",
+                "givataim",
+                "гиватаим",
+                "гиватайм",
+                "гиватаиме",
+                "гиватаиму",
+                "гиватаима",
+                "гиватайме",
+                "гиватайма",
+                "гиватайму",
+                "гиватаимы",
+                "гиватаям",
+                "гиватаяме",
+                "גבעתיים"
+            ],
+            "districts": [
+                {
+                    "id": "north_givatayim",
+                    "display": "Северный Гиватаим",
+                    "aliases": [
+                        "north givatayim",
+                        "northern givatayim",
+                        "северный гиватаим",
+                        "צפון גבעתיים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "borochov",
+                            "display": "Борохов",
+                            "aliases": [
+                                "borochov",
+                                "borochof",
+                                "בורוכוב",
+                                "борохов"
+                            ]
+                        },
+                        {
+                            "id": "arlozorov_givatayim",
+                            "display": "Арлозоров",
+                            "aliases": [
+                                "arlozorov givatayim",
+                                "ארלוזורוב גבעתיים",
+                                "арлозоров гиватаим"
+                            ]
+                        },
+                        {
+                            "id": "poalei_harakevet",
+                            "display": "Поалей-ха-Ракевет",
+                            "aliases": [
+                                "poalei harakevet",
+                                "פועלי הרכבת"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "central_givatayim",
+                    "display": "Центр Гиватаима",
+                    "aliases": [
+                        "central givatayim",
+                        "givatayim center",
+                        "центр гиватаима",
+                        "מרכז גבעתיים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "sheinkin_givatayim",
+                            "display": "Шейнкин",
+                            "aliases": [
+                                "sheinkin givatayim",
+                                "שינקין גבעתיים",
+                                "шейнкин гиватаим"
+                            ]
+                        },
+                        {
+                            "id": "givat_rambam",
+                            "display": "Гиват-Рамбам",
+                            "aliases": [
+                                "givat rambam",
+                                "גבעת רמבם",
+                                "גבעת רמב\"ם",
+                                "гиват рамбам"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_yosef",
+                            "display": "Кирьят-Йосеф",
+                            "aliases": [
+                                "kiryat yosef givatayim",
+                                "קרית יוסף",
+                                "קריית יוסף",
+                                "кирьят йосеф гиватаим"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "east_south_givatayim",
+                    "display": "Юго-восточный Гиватаим",
+                    "aliases": [
+                        "south east givatayim",
+                        "southeast givatayim",
+                        "юго-восточный гиватаим",
+                        "דרום מזרח גבעתיים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "givat_kozlovsky",
+                            "display": "Гиват-Козловски",
+                            "aliases": [
+                                "givat kozlovsky",
+                                "גבעת קוזלובסקי",
+                                "гиват козловски"
+                            ]
+                        },
+                        {
+                            "id": "armonim_givatayim",
+                            "display": "Армоним",
+                            "aliases": [
+                                "armonim givatayim",
+                                "ארמונים גבעתיים",
+                                "армоним гиватаим"
+                            ]
+                        },
+                        {
+                            "id": "tel_ganim_givatayim",
+                            "display": "Тель-Ганим",
+                            "aliases": [
+                                "tel ganim givatayim",
+                                "תל גנים גבעתיים",
+                                "тель ганим гиватаим"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "bat_yam",
+            "display": "Бат-Ям",
+            "aliases": [
+                "bat yam",
+                "bat-yam",
+                "batyam",
+                "бат ям",
+                "бат-ям",
+                "батям",
+                "бат яме",
+                "бат-яме",
+                "бат яма",
+                "бат-яма",
+                "батяма",
+                "батяме",
+                "батяму",
+                "בת ים",
+                "бат яму",
+                "бат-яму"
+            ],
+            "districts": [
+                {
+                    "id": "north_bat_yam",
+                    "display": "Северный Бат-Ям",
+                    "aliases": [
+                        "north bat yam",
+                        "northern bat yam",
+                        "northwest bat yam",
+                        "bat yam northwest",
+                        "bat yam, northwest",
+                        "северный бат ям",
+                        "северо-западный бат ям",
+                        "צפון בת ים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ramat_yosef",
+                            "display": "Рамат-Йосеф",
+                            "aliases": [
+                                "ramat yosef",
+                                "רמת יוסף",
+                                "рамат йосеф"
+                            ]
+                        },
+                        {
+                            "id": "shikun_vatikim_bat_yam",
+                            "display": "Шикун-Ватиким",
+                            "aliases": [
+                                "shikun vatikim bat yam",
+                                "veterans housing",
+                                "שיכון ותיקים בת ים",
+                                "шикун ватиким бат ям"
+                            ]
+                        },
+                        {
+                            "id": "amidar_bat_yam",
+                            "display": "Амидар",
+                            "aliases": [
+                                "amidar bat yam",
+                                "amidar; nitzana",
+                                "nitzana bat yam",
+                                "עמידר בת ים",
+                                "ניצנה בת ים",
+                                "амидар бат ям",
+                                "ницана бат ям"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "central_bat_yam",
+                    "display": "Центр Бат-Яма",
+                    "aliases": [
+                        "central bat yam",
+                        "bat yam center",
+                        "центр бат яма",
+                        "מרכז בת ים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "bat_yam_city_center",
+                            "display": "Центр Бат-Яма",
+                            "aliases": [
+                                "bat yam city center",
+                                "downtown bat yam",
+                                "מרכז העיר בת ים",
+                                "центр бат яма"
+                            ]
+                        },
+                        {
+                            "id": "gan_ha_ir_bat_yam",
+                            "display": "Ган-ха-Ир",
+                            "aliases": [
+                                "gan hair bat yam",
+                                "gan ha ir bat yam",
+                                "גן העיר בת ים",
+                                "ган ха ир бат ям"
+                            ]
+                        },
+                        {
+                            "id": "shikun_amidar",
+                            "display": "Шикун-Амидар",
+                            "aliases": [
+                                "shikun amidar",
+                                "שיכון עמידר",
+                                "шикун амидар"
+                            ]
+                        },
+                        {
+                            "id": "bat_yam_tayelet",
+                            "display": "Набережная Бат-Яма",
+                            "aliases": [
+                                "bat yam promenade",
+                                "bat yam tayelet",
+                                "first line sublet to the sea",
+                                "first line to the sea",
+                                "rock beach",
+                                "sela beach",
+                                "sea park",
+                                "south new",
+                                "masaryk 3a",
+                                "derekh ben-gurion 37",
+                                "derekh ben-gurion 59",
+                                "derekh ben-gurion 105",
+                                "derekh ben-gurion 138",
+                                "derech ben gurion bat yam",
+                                "ben gurion 37",
+                                "ben gurion 59",
+                                "ben gurion 99",
+                                "ben gurion 105",
+                                "ben gurion 138",
+                                "ben-gurion 37",
+                                "ben-gurion 59",
+                                "ben-gurion 99",
+                                "ben-gurion 105",
+                                "ben-gurion 138",
+                                "בן גוריון בת ים",
+                                "טיילת בת ים",
+                                "חוף הסלע",
+                                "набережная бат ям",
+                                "саут-нью",
+                                "саут нью",
+                                "масарык 3a",
+                                "первая линия у моря",
+                                "первая линия от моря",
+                                "1-й линии у моря",
+                                "бен-гурион 99",
+                                "бен гурион 99"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "south_bat_yam",
+                    "display": "Южный Бат-Ям",
+                    "aliases": [
+                        "south bat yam",
+                        "southern bat yam",
+                        "southwest bat yam",
+                        "bat yam southwest",
+                        "bat yam, southwest",
+                        "южный бат ям",
+                        "юго-западный бат ям",
+                        "דרום בת ים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ramat_hanasi",
+                            "display": "Рамат-ха-Наси",
+                            "aliases": [
+                                "ramat hanasi",
+                                "רמת הנשיא",
+                                "рамат ха наси"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_babov",
+                            "display": "Кирьят-Бабов",
+                            "aliases": [
+                                "kiryat babov",
+                                "קרית באבוב",
+                                "קריית באבוב",
+                                "кирьят бабов"
+                            ]
+                        },
+                        {
+                            "id": "ezor_hateasia_bat_yam",
+                            "display": "Промзона Бат-Яма",
+                            "aliases": [
+                                "bat yam industrial area",
+                                "bat yam, business quarter",
+                                "business quarter bat yam",
+                                "hakomemiyut bat yam",
+                                "ha-komemiyut bat yam",
+                                "אזור התעשייה בת ים",
+                                "קוממיות בת ים",
+                                "промзона бат ям"
+                            ]
+                        },
+                        {
+                            "id": "colony_beach",
+                            "display": "Колони-Бич",
+                            "aliases": [
+                                "colony beach",
+                                "kolony beach",
+                                "колони бич",
+                                "комплекс колони бич"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "herzliya",
+            "display": "Герцлия",
+            "aliases": [
+                "herzliya",
+                "hertzliya",
+                "herzliya pituach",
+                "герцлия",
+                "герцлии",
+                "герцлию",
+                "герцлие",
+                "герцлья",
+                "герцльи",
+                "герцлью",
+                "הרצליה"
+            ],
+            "districts": [
+                {
+                    "id": "central_herzliya",
+                    "display": "Центр Герцлии",
+                    "aliases": [
+                        "herzliya center",
+                        "center herzliya",
+                        "central herzliya",
+                        "центр герцлии",
+                        "מרכז הרצליה"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "herzliya_city_center",
+                            "display": "Центр Герцлии",
+                            "aliases": [
+                                "city center herzliya",
+                                "downtown herzliya",
+                                "מרכז העיר הרצליה",
+                                "центр герцлии"
+                            ]
+                        },
+                        {
+                            "id": "young_herzliya",
+                            "display": "Молодая Герцлия",
+                            "aliases": [
+                                "young herzliya",
+                                "herzliya hatzeira",
+                                "הרצליה הצעירה",
+                                "молодая герцлия"
+                            ]
+                        },
+                        {
+                            "id": "weizmann_herzliya",
+                            "display": "Вейцман",
+                            "aliases": [
+                                "weizmann herzliya",
+                                "ויצמן הרצליה",
+                                "вейцман герцлия"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "west_herzliya",
+                    "display": "Западная Герцлия",
+                    "aliases": [
+                        "west herzliya",
+                        "western herzliya",
+                        "מערב הרצליה",
+                        "западная герцлия"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "herzliya_pituach",
+                            "display": "Герцлия-Питуах",
+                            "aliases": [
+                                "herzliya pituach",
+                                "הרצליה פיתוח",
+                                "герцлия питуах"
+                            ]
+                        },
+                        {
+                            "id": "herzliya_marina",
+                            "display": "Марина Герцлии",
+                            "aliases": [
+                                "hamarina",
+                                "ha marina",
+                                "herzliya marina",
+                                "מרינה הרצליה",
+                                "המרינה",
+                                "марина герцлии"
+                            ]
+                        },
+                        {
+                            "id": "nof_yam",
+                            "display": "Ноф-Ям",
+                            "aliases": [
+                                "nof yam",
+                                "נוף ים",
+                                "ноф ям"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "east_herzliya",
+                    "display": "Восточная Герцлия",
+                    "aliases": [
+                        "east herzliya",
+                        "eastern herzliya",
+                        "מזרח הרצליה",
+                        "восточная герцлия"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "neve_amal",
+                            "display": "Неве-Амаль",
+                            "aliases": [
+                                "neve amal",
+                                "נווה עמל",
+                                "неве амаль"
+                            ]
+                        },
+                        {
+                            "id": "yad_hatisha",
+                            "display": "Яд-ха-Тиша",
+                            "aliases": [
+                                "yad hatisha",
+                                "יד התשעה",
+                                "яд ха тиша"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "holon",
+            "display": "Холон",
+            "aliases": [
+                "holon",
+                "холон",
+                "холоне",
+                "холона",
+                "холону",
+                "חולון"
+            ],
+            "districts": [
+                {
+                    "id": "central_holon",
+                    "display": "Центр Холона",
+                    "aliases": [
+                        "holon center",
+                        "center holon",
+                        "central holon",
+                        "центр холона",
+                        "מרכז חולון",
+                        "raseko b",
+                        "rasco b",
+                        "rasko b"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "holon_city_center",
+                            "display": "Центр Холона",
+                            "aliases": [
+                                "city center holon",
+                                "downtown holon",
+                                "מרכז העיר חולון",
+                                "центр холона",
+                                "holon city center"
+                            ]
+                        },
+                        {
+                            "id": "agrobank",
+                            "display": "Агробанк",
+                            "aliases": [
+                                "agrobank",
+                                "אגרובנק",
+                                "агробанк"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_avoda",
+                            "display": "Кирьят-Авода",
+                            "aliases": [
+                                "kiryat avoda",
+                                "קרית עבודה",
+                                "קריית עבודה",
+                                "кирьят авода"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "east_holon",
+                    "display": "Восточный Холон",
+                    "aliases": [
+                        "east holon",
+                        "eastern holon",
+                        "מזרח חולון",
+                        "восточный холон"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "kiryat_sharet_holon",
+                            "display": "Кирьят-Шарет",
+                            "aliases": [
+                                "kiryat sharet holon",
+                                "קרית שרת",
+                                "קריית שרת",
+                                "кирьят шарет холон"
+                            ]
+                        },
+                        {
+                            "id": "neot_rachel",
+                            "display": "Неот-Рахель",
+                            "aliases": [
+                                "neot rachel",
+                                "נאות רחל",
+                                "неот рахель"
+                            ]
+                        },
+                        {
+                            "id": "tel_gibborim",
+                            "display": "Тель-Гиборим",
+                            "aliases": [
+                                "tel gibborim",
+                                "תל גיבורים",
+                                "тель гиборим"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "south_west_holon",
+                    "display": "Юго-западный Холон",
+                    "aliases": [
+                        "south west holon",
+                        "southwest holon",
+                        "юго-западный холон",
+                        "דרום מערב חולון"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "jessy_cohen",
+                            "display": "Джесси-Коэн",
+                            "aliases": [
+                                "jessy cohen",
+                                "jesse cohen",
+                                "ג'סי כהן",
+                                "джесси коэн"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_ben_gurion_holon",
+                            "display": "Кирьят-Бен-Гурион",
+                            "aliases": [
+                                "kiryat ben gurion holon",
+                                "holon, kiryat ben gurion",
+                                "קרית בן גוריון חולון",
+                                "קריית בן גוריון חולון",
+                                "кирьят бен гурион холон"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "petah_tikva",
+            "display": "Петах-Тиква",
+            "aliases": [
+                "petah tikva",
+                "petah-tikva",
+                "petakh tikva",
+                "פתח תקווה",
+                "פתח-תקווה",
+                "петах тиква",
+                "петах-тиква",
+                "петах тикве",
+                "петах-тикве",
+                "петах тиквы",
+                "петах-тиквы",
+                "петах тикву",
+                "петах-тикву",
+                "петахтиква",
+                "петахтикве",
+                "петахтиквы",
+                "петахтикву",
+                "петахтик",
+                "петахтике",
+                "петахтики",
+                "петахтику"
+            ],
+            "districts": [
+                {
+                    "id": "central_petah_tikva",
+                    "display": "Центр Петах-Тиквы",
+                    "aliases": [
+                        "petah tikva center",
+                        "petakh tikva center",
+                        "quiet center",
+                        "center petah tikva",
+                        "центр петах тиквы",
+                        "מרכז פתח תקווה"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "petah_tikva_city_center",
+                            "display": "Центр Петах-Тиквы",
+                            "aliases": [
+                                "city center petah tikva",
+                                "quiet center",
+                                "מרכז העיר פתח תקווה",
+                                "центр петах тиквы"
+                            ]
+                        },
+                        {
+                            "id": "shifer",
+                            "display": "Шифер",
+                            "aliases": [
+                                "shifer",
+                                "שיפר",
+                                "шифер"
+                            ]
+                        },
+                        {
+                            "id": "kfar_ganim",
+                            "display": "Кфар-Ганим",
+                            "aliases": [
+                                "kfar ganim",
+                                "כפר גנים",
+                                "кфар ганим"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "north_petah_tikva",
+                    "display": "Северная Петах-Тиква",
+                    "aliases": [
+                        "north petah tikva",
+                        "northern petah tikva",
+                        "северная петах тиква",
+                        "צפון פתח תקווה"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "em_hamoshavot",
+                            "display": "Эм-ха-Мошавот",
+                            "aliases": [
+                                "em hamoshavot",
+                                "em ha moshavot",
+                                "אם המושבות",
+                                "эм ха мошавот"
+                            ]
+                        },
+                        {
+                            "id": "neve_gan_petah_tikva",
+                            "display": "Неве-Ган",
+                            "aliases": [
+                                "neve gan petah tikva",
+                                "נווה גן פתח תקווה",
+                                "неве ган петах тиква"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "east_south_petah_tikva",
+                    "display": "Юго-восточная Петах-Тиква",
+                    "aliases": [
+                        "south east petah tikva",
+                        "southeast petah tikva",
+                        "юго-восточная петах тиква",
+                        "דרום מזרח פתח תקווה"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "neve_ganim_petah_tikva",
+                            "display": "Неве-Ганим",
+                            "aliases": [
+                                "neve ganim",
+                                "neve ganim petah tikva",
+                                "נווה גנים",
+                                "неве ганим"
+                            ]
+                        },
+                        {
+                            "id": "hadar_ganim",
+                            "display": "Хадар-Ганим",
+                            "aliases": [
+                                "hadar ganim",
+                                "הדר גנים",
+                                "хадар ганим"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_arye",
+                            "display": "Кирьят-Арье",
+                            "aliases": [
+                                "kiryat arye",
+                                "קרית אריה",
+                                "קריית אריה",
+                                "кирьят арье"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "netanya",
+            "display": "Нетания",
+            "aliases": [
+                "netanya",
+                "netaniya",
+                "нетания",
+                "нетанья",
+                "нетании",
+                "нетанию",
+                "нетанью",
+                "натания",
+                "натанья",
+                "натании",
+                "натанию",
+                "натанью",
+                "נתניה"
+            ],
+            "districts": [
+                {
+                    "id": "central_netanya",
+                    "display": "Центр Нетании",
+                    "aliases": [
+                        "netanya center",
+                        "center netanya",
+                        "central netanya",
+                        "центр нетании",
+                        "מרכז נתניה"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "netanya_city_center",
+                            "display": "Центр Нетании",
+                            "aliases": [
+                                "city center netanya",
+                                "downtown netanya",
+                                "מרכז העיר נתניה",
+                                "центр нетании"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_hasharon",
+                            "display": "Кирьят-ха-Шарон",
+                            "aliases": [
+                                "kiryat hasharon",
+                                "קרית השרון",
+                                "קריית השרון",
+                                "кирьят ха шарон"
+                            ]
+                        },
+                        {
+                            "id": "ramat_chen_netanya",
+                            "display": "Рамат-Хен",
+                            "aliases": [
+                                "ramat chen netanya",
+                                "רמת חן נתניה",
+                                "рамат хен нетания"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "south_netanya",
+                    "display": "Южная Нетания",
+                    "aliases": [
+                        "south netanya",
+                        "southern netanya",
+                        "южная нетания",
+                        "דרום נתניה"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ir_yamim",
+                            "display": "Ир-Ямим",
+                            "aliases": [
+                                "ir yamim",
+                                "עיר ימים",
+                                "ир ямим"
+                            ]
+                        },
+                        {
+                            "id": "ramat_poleg",
+                            "display": "Рамат-Полег",
+                            "aliases": [
+                                "ramat poleg",
+                                "רמת פולג",
+                                "рамат полег"
+                            ]
+                        },
+                        {
+                            "id": "neot_shaked",
+                            "display": "Неот-Шакед",
+                            "aliases": [
+                                "neot shaked",
+                                "נאות שקד",
+                                "неот шакед"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "north_netanya",
+                    "display": "Северная Нетания",
+                    "aliases": [
+                        "north netanya",
+                        "northern netanya",
+                        "северная нетания",
+                        "צפון נתניה"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ein_hatchelet",
+                            "display": "Эйн-ха-Тхелет",
+                            "aliases": [
+                                "ein hatchelet",
+                                "עין התכלת",
+                                "эйн ха тхелет"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_sanz",
+                            "display": "Кирьят-Санц",
+                            "aliases": [
+                                "kiryat sanz",
+                                "קרית צאנז",
+                                "קריית צאנז",
+                                "кирьят санц"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "jerusalem",
+            "display": "Иерусалим",
+            "aliases": [
+                "jerusalem",
+                "иерусалим",
+                "иерусалиме",
+                "иерусалима",
+                "иерусалиму",
+                "ירושלים"
+            ],
+            "districts": [
+                {
+                    "id": "central_jerusalem",
+                    "display": "Центр Иерусалима",
+                    "aliases": [
+                        "jerusalem center",
+                        "center jerusalem",
+                        "central jerusalem",
+                        "центр иерусалима",
+                        "מרכז ירושלים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "jerusalem_city_center",
+                            "display": "Центр Иерусалима",
+                            "aliases": [
+                                "city center jerusalem",
+                                "downtown jerusalem",
+                                "מרכז העיר ירושלים",
+                                "центр иерусалима"
+                            ]
+                        },
+                        {
+                            "id": "nachlaot",
+                            "display": "Нахлаот",
+                            "aliases": [
+                                "nachlaot",
+                                "נחלאות",
+                                "нахлаот"
+                            ]
+                        },
+                        {
+                            "id": "rehavia",
+                            "display": "Рехавия",
+                            "aliases": [
+                                "rehavia",
+                                "rechavia",
+                                "רחביה",
+                                "рехавия"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "south_jerusalem",
+                    "display": "Южный Иерусалим",
+                    "aliases": [
+                        "south jerusalem",
+                        "southern jerusalem",
+                        "южный иерусалим",
+                        "דרום ירושלים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "german_colony_jerusalem",
+                            "display": "Немецкая колония",
+                            "aliases": [
+                                "german colony jerusalem",
+                                "המושבה הגרמנית ירושלים",
+                                "немецкая колония иерусалим"
+                            ]
+                        },
+                        {
+                            "id": "katamon",
+                            "display": "Катамон",
+                            "aliases": [
+                                "katamon",
+                                "קטמון",
+                                "катамон"
+                            ]
+                        },
+                        {
+                            "id": "baka",
+                            "display": "Бака",
+                            "aliases": [
+                                "baka",
+                                "baqa",
+                                "בקעה",
+                                "бака"
+                            ]
+                        },
+                        {
+                            "id": "talpiot",
+                            "display": "Тальпиот",
+                            "aliases": [
+                                "talpiot",
+                                "תלפיות",
+                                "тальпиот"
+                            ]
+                        },
+                        {
+                            "id": "har_homa",
+                            "display": "Хар-Хома",
+                            "aliases": [
+                                "har homa",
+                                "homat shmuel",
+                                "חומת שמואל",
+                                "הר חומה",
+                                "хар хома"
+                            ]
+                        },
+                        {
+                            "id": "armon_hanatziv",
+                            "display": "Армон-ха-Нацив",
+                            "aliases": [
+                                "armon hanatziv",
+                                "armon ha natziv",
+                                "east talpiot",
+                                "ארמון הנציב",
+                                "תלפיות מזרח",
+                                "армон ха нацив"
+                            ]
+                        },
+                        {
+                            "id": "new_arnona",
+                            "display": "Новая Арнона",
+                            "aliases": [
+                                "new arnona",
+                                "arnona slopes",
+                                "arnona jerusalem",
+                                "ארנונה החדשה",
+                                "ארנונה ירושלים",
+                                "новая арнона"
+                            ]
+                        },
+                        {
+                            "id": "ramot_rachel",
+                            "display": "Рамат-Рахель",
+                            "aliases": [
+                                "ramot rachel",
+                                "ramat rachel",
+                                "רמת רחל",
+                                "рамат рахель"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "north_jerusalem",
+                    "display": "Северный Иерусалим",
+                    "aliases": [
+                        "north jerusalem",
+                        "northern jerusalem",
+                        "северный иерусалим",
+                        "צפון ירושלים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ramot_jerusalem",
+                            "display": "Рамот",
+                            "aliases": [
+                                "ramot jerusalem",
+                                "רמות ירושלים",
+                                "רמות",
+                                "рамот иерусалим"
+                            ]
+                        },
+                        {
+                            "id": "pisgat_zeev",
+                            "display": "Писгат-Зеев",
+                            "aliases": [
+                                "pisgat zeev",
+                                "פסגת זאב",
+                                "писгат зеев"
+                            ]
+                        },
+                        {
+                            "id": "french_hill",
+                            "display": "Френч-Хилл",
+                            "aliases": [
+                                "french hill",
+                                "הגבעה הצרפתית",
+                                "френч хилл"
+                            ]
+                        },
+                        {
+                            "id": "ramat_eshkol_jerusalem",
+                            "display": "Рамат-Эшколь",
+                            "aliases": [
+                                "ramat eshkol jerusalem",
+                                "jerusalem, ramat eshkol",
+                                "רמת אשכול ירושלים",
+                                "рамат эшколь иерусалим"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "west_jerusalem",
+                    "display": "Западный Иерусалим",
+                    "aliases": [
+                        "west jerusalem",
+                        "western jerusalem",
+                        "западный иерусалим",
+                        "מערב ירושלים"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "kiryat_yovel",
+                            "display": "Кирьят-Йовель",
+                            "aliases": [
+                                "kiryat yovel",
+                                "kiryat yuval",
+                                "קרית יובל",
+                                "קריית יובל",
+                                "кирьят йовель"
+                            ]
+                        },
+                        {
+                            "id": "beit_hakerem",
+                            "display": "Бейт-ха-Керем",
+                            "aliases": [
+                                "beit hakerem",
+                                "beit ha kerem",
+                                "בית הכרם",
+                                "бейт ха керем"
+                            ]
+                        },
+                        {
+                            "id": "ein_kerem",
+                            "display": "Айн-Керем",
+                            "aliases": [
+                                "ein kerem",
+                                "ein karem",
+                                "ayn kerem",
+                                "ayn karem",
+                                "עין כרם",
+                                "эйн керем",
+                                "ейн керем",
+                                "айн керем"
+                            ]
+                        },
+                        {
+                            "id": "gilo",
+                            "display": "Гило",
+                            "aliases": [
+                                "gilo",
+                                "גילה",
+                                "гило"
+                            ]
+                        },
+                        {
+                            "id": "ramat_sharet",
+                            "display": "Рамат-Шарет",
+                            "aliases": [
+                                "ramat sharet",
+                                "ramat sheret",
+                                "רמת שרת",
+                                "рамат шарет"
+                            ]
+                        },
+                        {
+                            "id": "givat_shaul",
+                            "display": "Гиват-Шауль",
+                            "aliases": [
+                                "givat shaul",
+                                "גבעת שאול",
+                                "гиват шауль"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_haleom",
+                            "display": "Кирьят-ха-Леом",
+                            "aliases": [
+                                "kiryat haleom",
+                                "kiryat ha leom",
+                                "kiryat hale'um",
+                                "קריית הלאום",
+                                "קרית הלאום",
+                                "кирьят ха леом"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "krayot",
+            "display": "Крайот",
+            "aliases": [
+                "krayot",
+                "the krayot",
+                "крайот",
+                "криот",
+                "קריות",
+                "הקריות",
+                "крийот",
+                "кириот",
+                "криете",
+                "криеты",
+                "криотах",
+                "краёт",
+                "краёте",
+                "краёты",
+                "краете",
+                "краеты"
+            ],
+            "districts": [
+                {
+                    "id": "central_krayot",
+                    "display": "Центр Крайот",
+                    "aliases": [
+                        "central krayot",
+                        "מרכז הקריות",
+                        "центр крайот"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "kiryat_motzkin_krayot",
+                            "display": "Кирьят-Моцкин",
+                            "aliases": [
+                                "kiryat motzkin krayot",
+                                "קרית מוצקין הקריות",
+                                "קריית מוצקין הקריות",
+                                "кирьят моцкин крайот"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_bialik_krayot",
+                            "display": "Кирьят-Бялик",
+                            "aliases": [
+                                "kiryat bialik krayot",
+                                "קרית ביאליק הקריות",
+                                "קריית ביאליק הקריות",
+                                "кирьят бялик крайот"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "coastal_krayot",
+                    "display": "Прибрежные Крайот",
+                    "aliases": [
+                        "coastal krayot",
+                        "קריות חוף",
+                        "крайот у моря"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "kiryat_yam_krayot",
+                            "display": "Кирьят-Ям",
+                            "aliases": [
+                                "kiryat yam krayot",
+                                "קרית ים הקריות",
+                                "קריית ים הקריות",
+                                "кирьят ям крайот"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "kiryat_motzkin",
+            "display": "Кирьят-Моцкин",
+            "aliases": [
+                "kiryat motzkin",
+                "kiryat-motzkin",
+                "qiryat motzkin",
+                "кирьят моцкин",
+                "кирьят-моцкин",
+                "קרית מוצקין",
+                "קריית מוצקין",
+                "ק. מוצקין",
+                "מוצקין",
+                "kiriyat motzkin",
+                "kiriyat-motzkin",
+                "кириат моцкин",
+                "кириат-моцкин",
+                "кириат моцкине",
+                "кириат-моцкине",
+                "криат моцкин",
+                "криат-моцкин",
+                "криат моцкине",
+                "криат-моцкине",
+                "кирият моцкин",
+                "кирият-моцкин",
+                "кирият моцкине",
+                "кирият-моцкине",
+                "кирьят моцкине",
+                "кирьят-моцкине"
+            ],
+            "districts": [
+                {
+                    "id": "central_kiryat_motzkin",
+                    "display": "Центр Кирьят-Моцкина",
+                    "aliases": [
+                        "central kiryat motzkin",
+                        "kiryat motzkin center",
+                        "центр кирьят моцкина",
+                        "מרכז קרית מוצקין",
+                        "מרכז קריית מוצקין"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "motzkin_train_area",
+                            "display": "Район ракевета",
+                            "aliases": [
+                                "rakavet kiryat motzkin",
+                                "train station kiryat motzkin",
+                                "רכבת קרית מוצקין",
+                                "רכבת קריית מוצקין",
+                                "ракевет кирьят моцкин",
+                                "рядом с ракевет в кирьят моцкин"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "kiryat_ata",
+            "display": "Кирьят-Ата",
+            "aliases": [
+                "kiryat ata",
+                "kiryat-ata",
+                "qiryat ata",
+                "кирьят ата",
+                "кирьят-ата",
+                "קרית אתא",
+                "קריית אתא",
+                "kiriyat ata",
+                "kiriyat-ata",
+                "кириат ата",
+                "кириат-ата",
+                "кириат ате",
+                "кириат-ате",
+                "криат ата",
+                "криат-ата",
+                "криат ате",
+                "криат-ате",
+                "кирият ата",
+                "кирият-ата",
+                "кирият ате",
+                "кирият-ате",
+                "кирьят ате",
+                "кирьят-ате"
+            ],
+            "districts": [
+                {
+                    "id": "central_kiryat_ata",
+                    "display": "Центр Кирьят-Аты",
+                    "aliases": [
+                        "central kiryat ata",
+                        "kiryat ata center",
+                        "центр кирьят аты",
+                        "מרכז קרית אתא",
+                        "מרכז קריית אתא"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "givat_harakafot",
+                            "display": "Гиват-ха-Ракафот",
+                            "aliases": [
+                                "givat harakafot",
+                                "גבעת הרקפות",
+                                "гиват ха ракафот"
+                            ]
+                        },
+                        {
+                            "id": "ben_ami_kiryat_ata",
+                            "display": "Бен-Ами",
+                            "aliases": [
+                                "ben ami kiryat ata",
+                                "ben ami 15",
+                                "בן עמי קרית אתא",
+                                "בן עמי קריית אתא",
+                                "бен ами кирьят ата"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "kiryat_bialik",
+            "display": "Кирьят-Бялик",
+            "aliases": [
+                "kiryat bialik",
+                "kiryat-bialik",
+                "qiryat bialik",
+                "кирьят бялик",
+                "кирьят-бялик",
+                "קרית ביאליק",
+                "קריית ביאליק",
+                "kiriyat bialik",
+                "kiriyat-bialik",
+                "кириат бялик",
+                "кириат-бялик",
+                "кириат бялике",
+                "кириат-бялике",
+                "криат бялик",
+                "криат-бялик",
+                "криат бялике",
+                "криат-бялике",
+                "кирият бялик",
+                "кирият-бялик",
+                "кирият бялике",
+                "кирият-бялике",
+                "кирьят бялике",
+                "кирьят-бялике"
+            ],
+            "districts": [
+                {
+                    "id": "central_kiryat_bialik",
+                    "display": "Центр Кирьят-Бялика",
+                    "aliases": [
+                        "central kiryat bialik",
+                        "kiryat bialik center",
+                        "центр кирьят бялика",
+                        "מרכז קרית ביאליק",
+                        "מרכז קריית ביאליק"
+                    ],
+                    "neighborhoods": []
+                }
+            ]
+        },
+        {
+            "id": "kiryat_yam",
+            "display": "Кирьят-Ям",
+            "aliases": [
+                "kiryat yam",
+                "kiryat-yam",
+                "qiryat yam",
+                "кирьят ям",
+                "кирьят-ям",
+                "קרית ים",
+                "קריית ים",
+                "kiriyat yam",
+                "kiriyat-yam",
+                "кириат ям",
+                "кириат-ям",
+                "кириат яме",
+                "кириат-яме",
+                "криат ям",
+                "криат-ям",
+                "криат яме",
+                "криат-яме",
+                "кирият ям",
+                "кирият-ям",
+                "кирият яме",
+                "кирият-яме",
+                "кирьят яме",
+                "кирьят-яме"
+            ],
+            "districts": [
+                {
+                    "id": "coastal_kiryat_yam",
+                    "display": "Прибрежный Кирьят-Ям",
+                    "aliases": [
+                        "coastal kiryat yam",
+                        "kiryat yam beach",
+                        "near the sea kiryat yam",
+                        "у моря кирьят ям",
+                        "קרית ים חוף",
+                        "קריית ים חוף"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "kiryat_yam_beach",
+                            "display": "Пляж Кирьят-Яма",
+                            "aliases": [
+                                "kiryat yam beach",
+                                "sea kiryat yam",
+                                "у моря кирьят ям",
+                                "קרית ים ים",
+                                "קריית ים ים"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "nesher",
+            "display": "Нешер",
+            "aliases": [
+                "nesher",
+                "necher",
+                "нешер",
+                "נשר",
+                "בנשר",
+                "нешере"
+            ]
+        },
+        {
+            "id": "tirat_carmel",
+            "display": "Тират-Кармель",
+            "aliases": [
+                "tirat carmel",
+                "tirat-carmel",
+                "tirat hakarmel",
+                "tirat ha carmel",
+                "тират кармель",
+                "тират-кармель",
+                "טירת כרמל",
+                "טירת הכרמל",
+                "тира́т кармель",
+                "тират кармеле",
+                "тират-кармеле"
+            ]
+        },
+        {
+            "id": "hof_hacarmel",
+            "display": "Хоф-ха-Кармель",
+            "aliases": [
+                "hof hacarmel",
+                "hof ha carmel",
+                "hof hakarmel",
+                "carmel coast",
+                "хоф הכרמל",
+                "хоф-ха-кармель",
+                "חוף הכרמל",
+                "אזור חוף הכרמל"
+            ]
+        },
+        {
+            "id": "kiryat_tivon",
+            "display": "Кирьят-Тивон",
+            "aliases": [
+                "kiryat tivon",
+                "kiryat-tivon",
+                "tivon",
+                "qiryat tivon",
+                "кирьят тивон",
+                "кирьят-тивон",
+                "тивон",
+                "קרית טבעון",
+                "קריית טבעון",
+                "טבעון",
+                "kiriyat tivon",
+                "кириат тивон",
+                "кириат тивоне",
+                "кирьят тивоне"
+            ]
+        },
+        {
+            "id": "beer_sheva",
+            "display": "Беэр-Шева",
+            "aliases": [
+                "beer sheva",
+                "beersheba",
+                "beer-sheva",
+                "be'er sheva",
+                "беэр шева",
+                "беэр-шева",
+                "беер шева",
+                "беер-шева",
+                "беершева",
+                "беершевы",
+                "беершеве",
+                "беершеву",
+                "беершева",
+                "бээр шева",
+                "бээр шевы",
+                "бээр-шевы",
+                "беэр шевы",
+                "беэр-шевы",
+                "беер шевы",
+                "беер-шевы",
+                "באר שבע",
+                "באר-שבע",
+                "מבאר שבע",
+                "беэр шеве",
+                "беэр-шеве",
+                "neighborhood 11",
+                "beer sheva neighborhood 11"
+            ]
+        },
+        {
+            "id": "rishon_lezion",
+            "display": "Ришон-ле-Цион",
+            "aliases": [
+                "rishon lezion",
+                "rishon le zion",
+                "rishon leziyyon",
+                "rishon",
+                "ришон ле цион",
+                "ришон-ле-цион",
+                "ришон",
+                "ראשון לציון",
+                "ראשל\"צ",
+                "ראשון",
+                "rishon-le-zion",
+                "ришоне",
+                "ришон лецион",
+                "ришон-лецион",
+                "ришон ле ционе",
+                "ришон-ле-ционе",
+                "ришона",
+                "ришону",
+                "ришон ле циона",
+                "ришон-ле-циона",
+                "ришон ле циону",
+                "ришон-ле-циону",
+                "ришон лециона",
+                "ришон-лециона",
+                "ришон лециону",
+                "ришон-лециону",
+                "ришонлецион",
+                "ришонлеционе",
+                "ришонлециона",
+                "ришонлециону"
+            ]
+        },
+        {
+            "id": "ashkelon",
+            "display": "Ашкелон",
+            "aliases": [
+                "ashkelon",
+                "ашкелон",
+                "ашкелоне",
+                "ашкелона",
+                "ашкелону",
+                "אשקלון",
+                "מאשקלון",
+                "neve hadarim ashkelon"
+            ]
+        },
+        {
+            "id": "nahariya",
+            "display": "Нагария",
+            "aliases": [
+                "nahariya",
+                "nahariyya",
+                "נהריה",
+                "בנהריה",
+                "нагария",
+                "нагарии",
+                "naharia",
+                "нагарие",
+                "нагарию"
+            ]
+        },
+        {
+            "id": "zichron_yaakov",
+            "display": "Зихрон-Яаков",
+            "aliases": [
+                "zichron yaakov",
+                "zikhron yaakov",
+                "zichron",
+                "зихрон яаков",
+                "зихрон-яаков",
+                "זכרון יעקב",
+                "זיכרון יעקב",
+                "זכרון",
+                "зихрон яакове",
+                "зихрон-яакове"
+            ]
+        },
+        {
+            "id": "karmiel",
+            "display": "Кармиэль",
+            "aliases": [
+                "karmiel",
+                "carmiel",
+                "кармиэль",
+                "кармиэле",
+                "כרמיאל"
+            ]
+        },
+        {
+            "id": "ramla",
+            "display": "Рамла",
+            "aliases": [
+                "ramla",
+                "ramle",
+                "рамле",
+                "рамла",
+                "רמלה"
+            ]
+        },
+        {
+            "id": "misgav",
+            "display": "Мисгав",
+            "aliases": [
+                "misgav",
+                "misgab",
+                "мисгав",
+                "משגב",
+                "איזור משגב",
+                "אזור משגב"
+            ]
+        },
+        {
+            "id": "raanana",
+            "display": "Раанана",
+            "aliases": [
+                "raanana",
+                "ra'anana",
+                "ra'ananna",
+                "раанана",
+                "раанане",
+                "раананы",
+                "раанану",
+                "רעננה"
+            ],
+            "districts": [
+                {
+                    "id": "central_raanana",
+                    "display": "Центр Раананы",
+                    "aliases": [
+                        "central raanana",
+                        "raanana center",
+                        "центр раананы",
+                        "מרכז רעננה",
+                        "raanana south center",
+                        "south center raanana"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "ahuza_raanana",
+                            "display": "Ахуза",
+                            "aliases": [
+                                "ahuza raanana",
+                                "ahuza 88",
+                                "אחוזה רעננה",
+                                "אחוזה 88",
+                                "ахуза раанана"
+                            ]
+                        },
+                        {
+                            "id": "kiryat_david_remez",
+                            "display": "Кирьят-Давид-Ремез",
+                            "aliases": [
+                                "kiryat david remez",
+                                "david remez raanana",
+                                "קרית דוד רמז",
+                                "קריית דוד רמז",
+                                "кирьят давид ремез"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "id": "lev_hapark_raanana",
+                    "display": "Лев-ха-Парк",
+                    "aliases": [
+                        "lev hapark raanana",
+                        "lev ha park raanana",
+                        "לב הפארק רעננה",
+                        "лев ха парк раанана"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "lev_hapark_raanana_neighborhood",
+                            "display": "Лев-ха-Парк",
+                            "aliases": [
+                                "lev hapark",
+                                "lev ha park",
+                                "לב הפארק",
+                                "лев ха парк"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "modiin",
+            "display": "Модиин",
+            "aliases": [
+                "modiin",
+                "modi'in",
+                "modi'in-maccabim-re'ut",
+                "модиин",
+                "модиине",
+                "מודיעין",
+                "ממודיעין",
+                "modiin-maccabim-reut"
+            ]
+        },
+        {
+            "id": "kiryat_gat",
+            "display": "Кирьят-Гат",
+            "aliases": [
+                "kiryat gat",
+                "kiryat-gat",
+                "qiryat gat",
+                "кирьят гат",
+                "кирьят-гат",
+                "קרית גת",
+                "קריית גת",
+                "кириат гат",
+                "кириат гате",
+                "кирьят гате"
+            ]
+        },
+        {
+            "id": "pardes_hanna",
+            "display": "Пардес-Хана",
+            "aliases": [
+                "pardes hanna",
+                "pardes hana",
+                "pardes-hanna",
+                "pardes-hana",
+                "пардес хана",
+                "пардес-хана",
+                "פרדס חנה",
+                "פרדס-חנה",
+                "pardes hanna-karkur",
+                "пардес хане",
+                "пардес-хане"
+            ]
+        },
+        {
+            "id": "afula",
+            "display": "Афула",
+            "aliases": [
+                "afula",
+                "афула",
+                "афуле",
+                "עפולה"
+            ]
+        },
+        {
+            "id": "akko",
+            "display": "Акко",
+            "aliases": [
+                "acre",
+                "akko",
+                "acco",
+                "акко",
+                "עכו"
+            ]
+        },
+        {
+            "id": "arad",
+            "display": "Арад",
+            "aliases": [
+                "arad",
+                "арад",
+                "араде",
+                "ערד"
+            ]
+        },
+        {
+            "id": "ariel",
+            "display": "Ариэль",
+            "aliases": [
+                "ariel",
+                "ариэль",
+                "אריאל"
+            ]
+        },
+        {
+            "id": "ashdod",
+            "display": "Ашдод",
+            "aliases": [
+                "ashdod",
+                "ашдод",
+                "ашдоде",
+                "ашдода",
+                "ашдоду",
+                "אשדוד"
+            ]
+        },
+        {
+            "id": "beit_shemesh",
+            "display": "Бейт-Шемеш",
+            "aliases": [
+                "beit shemesh",
+                "beit-shemesh",
+                "бейт шемеш",
+                "бейт-шемеш",
+                "бейт шемеше",
+                "бейт-шемеше",
+                "בית שמש"
+            ]
+        },
+        {
+            "id": "bnei_brak",
+            "display": "Бней-Брак",
+            "aliases": [
+                "bnei brak",
+                "bnei-brak",
+                "бней брак",
+                "бней-брак",
+                "бней браке",
+                "бней-браке",
+                "בני ברק"
+            ]
+        },
+        {
+            "id": "gan_yavne",
+            "display": "Ган-Явне",
+            "aliases": [
+                "gan yavne",
+                "gan-yavne",
+                "ган явне",
+                "ган-явне",
+                "גן יבנה"
+            ]
+        },
+        {
+            "id": "ganei_tikva",
+            "display": "Ганей-Тиква",
+            "aliases": [
+                "ganei tikva",
+                "ganei-tikva",
+                "ганей тиква",
+                "ганей-тиква",
+                "ганей тикве",
+                "גני תקווה",
+                "givat savyon",
+                "givat savion"
+            ],
+            "districts": [
+                {
+                    "id": "central_ganei_tikva",
+                    "display": "Центр Ганей-Тиквы",
+                    "aliases": [
+                        "central ganei tikva",
+                        "ganei tikva center",
+                        "givat savyon",
+                        "givat savion",
+                        "גבעת סביון",
+                        "центр ганей тиквы"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "gedera",
+            "display": "Гедера",
+            "aliases": [
+                "gedera",
+                "gdera",
+                "гедера",
+                "гедере",
+                "גדרה"
+            ]
+        },
+        {
+            "id": "givat_shmuel",
+            "display": "Гиват-Шмуэль",
+            "aliases": [
+                "givat shmuel",
+                "givat-shmuel",
+                "гиват шмуэль",
+                "гиват шмуэле",
+                "גבעת שמואל"
+            ]
+        },
+        {
+            "id": "dimona",
+            "display": "Димона",
+            "aliases": [
+                "dimona",
+                "димона",
+                "димоне",
+                "דימונה"
+            ]
+        },
+        {
+            "id": "yehud",
+            "display": "Йехуд",
+            "aliases": [
+                "yehud",
+                "yehud-monosson",
+                "йехуд",
+                "иехуд",
+                "יהוד"
+            ]
+        },
+        {
+            "id": "yokneam",
+            "display": "Йокнеам",
+            "aliases": [
+                "yokneam",
+                "yokneam illit",
+                "йокнеам",
+                "екнеам",
+                "יקנעם"
+            ]
+        },
+        {
+            "id": "caesarea",
+            "display": "Кейсария",
+            "aliases": [
+                "caesarea",
+                "cesarea",
+                "кесария",
+                "кейсария",
+                "קיסריה"
+            ]
+        },
+        {
+            "id": "kiryat_malakhi",
+            "display": "Кирьят-Малахи",
+            "aliases": [
+                "kiryat malakhi",
+                "kiryat malachi",
+                "kiryat-malakhi",
+                "кириат малахи",
+                "кирьят малахи",
+                "קרית מלאכי",
+                "קריית מלאכי"
+            ]
+        },
+        {
+            "id": "kiryat_ono",
+            "display": "Кирьят-Оно",
+            "aliases": [
+                "kiryat ono",
+                "kiryat-ono",
+                "kiriyat ono",
+                "kiriyat-ono",
+                "кириат оно",
+                "кириат-оно",
+                "кирият оно",
+                "кирият-оно",
+                "קרית אונו",
+                "קריית אונו",
+                "кирьят оно",
+                "кирьят-оно"
+            ]
+        },
+        {
+            "id": "kiryat_haim",
+            "display": "Кирьят-Хаим",
+            "aliases": [
+                "kiryat haim",
+                "kiryat-haim",
+                "kiryat hayim",
+                "kiriyat haim",
+                "kiriyat-haim",
+                "kiriyat hayim",
+                "кириат хаим",
+                "кириат-хаим",
+                "кириат хаиме",
+                "кириат-хаиме",
+                "криат хаим",
+                "криат-хаим",
+                "криат хаиме",
+                "криат-хаиме",
+                "кирият хаим",
+                "кирият-хаим",
+                "кирият хаиме",
+                "кирият-хаиме",
+                "кирьят хаим",
+                "кирьят-хаим",
+                "кирьят хаиме",
+                "кирьят-хаиме",
+                "קרית חיים",
+                "קריית חיים"
+            ]
+        },
+        {
+            "id": "kiryat_shmona",
+            "display": "Кирьят-Шмона",
+            "aliases": [
+                "kiryat shmona",
+                "kiryat-shmona",
+                "кириат шмона",
+                "кирьят шмона",
+                "קרית שמונה",
+                "קריית שמונה"
+            ]
+        },
+        {
+            "id": "kiryat_ekron",
+            "display": "Кирьят-Экрон",
+            "aliases": [
+                "kiryat ekron",
+                "kiryat-ekron",
+                "kiriyat ekron",
+                "кириат экрон",
+                "кирьят экрон",
+                "кириат экроне",
+                "кирьят экроне",
+                "קרית עקרון",
+                "קריית עקרון"
+            ]
+        },
+        {
+            "id": "kfar_saba",
+            "display": "Кфар-Саба",
+            "aliases": [
+                "kfar saba",
+                "kfar-saba",
+                "кфар саба",
+                "кфар-саба",
+                "кфар сабе",
+                "кфар-сабе",
+                "кфар сабы",
+                "кфар-сабы",
+                "кфар сабу",
+                "кфар-сабу",
+                "кфарсаба",
+                "кфарсабе",
+                "кфарсабы",
+                "кфарсабу",
+                "כפר סבא"
+            ],
+            "districts": [
+                {
+                    "id": "central_kfar_saba",
+                    "display": "Центр Кфар-Сабы",
+                    "aliases": [
+                        "central kfar saba",
+                        "kfar saba center",
+                        "центр кфар сабы",
+                        "מרכז כפר סבא"
+                    ],
+                    "neighborhoods": [
+                        {
+                            "id": "kfar_saba_city_center",
+                            "display": "Центр Кфар-Сабы",
+                            "aliases": [
+                                "city center kfar saba",
+                                "downtown kfar saba",
+                                "מרכז העיר כפר סבא",
+                                "центр кфар сабы"
+                            ]
+                        },
+                        {
+                            "id": "city_center_south_kfar_saba",
+                            "display": "Южный центр Кфар-Сабы",
+                            "aliases": [
+                                "city center south",
+                                "kfar saba city center south",
+                                "ben gurion 61",
+                                "ben-gurion 61",
+                                "בן גוריון 61 כפר סבא",
+                                "южный центр кфар сабы"
+                            ]
+                        }
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "lod",
+            "display": "Лод",
+            "aliases": [
+                "lod",
+                "лод",
+                "לוד"
+            ]
+        },
+        {
+            "id": "maale_adumim",
+            "display": "Маале-Адумим",
+            "aliases": [
+                "maale adumim",
+                "maale-adumim",
+                "маале адумим",
+                "маале адумиме",
+                "מעלה אדומים"
+            ]
+        },
+        {
+            "id": "maalot_tarshiha",
+            "display": "Маалот-Таршиха",
+            "aliases": [
+                "maalot tarshiha",
+                "maalot-tarshiha",
+                "маалот таршиха",
+                "маалот-таршиха",
+                "маалот",
+                "таршиха",
+                "מעלות תרשיחא"
+            ]
+        },
+        {
+            "id": "mazkeret_batya",
+            "display": "Мазкерет-Батья",
+            "aliases": [
+                "mazkeret batya",
+                "mazkeret-batya",
+                "мазкерет батья",
+                "мазкерет-батья",
+                "מזכרת בתיה"
+            ]
+        },
+        {
+            "id": "migdal_haemek",
+            "display": "Мигдаль-ха-Эмек",
+            "aliases": [
+                "migdal haemek",
+                "migdal ha emek",
+                "мигдаль ха эмек",
+                "מגדל העמק"
+            ]
+        },
+        {
+            "id": "ness_ziona",
+            "display": "Нес-Циона",
+            "aliases": [
+                "nes tsiyona",
+                "ness ziona",
+                "nes ziona",
+                "нес циона",
+                "нес-циона",
+                "нес ционе",
+                "нес-ционе",
+                "נס ציונה"
+            ]
+        },
+        {
+            "id": "netivot",
+            "display": "Нетивот",
+            "aliases": [
+                "netivot",
+                "нетивот",
+                "נתיבות"
+            ]
+        },
+        {
+            "id": "nof_hagalil",
+            "display": "Ноф-ха-Галиль",
+            "aliases": [
+                "nof hagalil",
+                "nof ha galil",
+                "ноф ха галиль",
+                "נוף הגליל"
+            ]
+        },
+        {
+            "id": "or_akiva",
+            "display": "Ор-Акива",
+            "aliases": [
+                "or akiva",
+                "or-akiva",
+                "ор акива",
+                "ор-акива",
+                "ор акиве",
+                "ор-акиве",
+                "אור עקיבא"
+            ]
+        },
+        {
+            "id": "or_yehuda",
+            "display": "Ор-Йехуда",
+            "aliases": [
+                "or yehuda",
+                "or-yehuda",
+                "ор йехуда",
+                "ор иегуда",
+                "ор йехуде",
+                "ор иегуде",
+                "אור יהודה"
+            ]
+        },
+        {
+            "id": "ofakim",
+            "display": "Офаким",
+            "aliases": [
+                "ofakim",
+                "офаким",
+                "офакиме",
+                "אופקים"
+            ]
+        },
+        {
+            "id": "ramat_yishai",
+            "display": "Рамат-Ишай",
+            "aliases": [
+                "ramat yishai",
+                "ramat-yishai",
+                "рамат ишай",
+                "рамат-ишай",
+                "рамат ишае",
+                "רמת ישי"
+            ]
+        },
+        {
+            "id": "ramat_hasharon",
+            "display": "Рамат-ха-Шарон",
+            "aliases": [
+                "ramat hasharon",
+                "ramat ha sharon",
+                "ramat-hasharon",
+                "рамат ха шарон",
+                "рамат-ха-шарон",
+                "рамат ха шароне",
+                "רמת השרון"
+            ]
+        },
+        {
+            "id": "rahat",
+            "display": "Рахат",
+            "aliases": [
+                "rahat",
+                "рахат",
+                "рахате",
+                "רהט"
+            ]
+        },
+        {
+            "id": "rehovot",
+            "display": "Реховот",
+            "aliases": [
+                "rehovot",
+                "rehovoth",
+                "реховот",
+                "реховоте",
+                "реховота",
+                "реховоту",
+                "רחובות",
+                "rekhovot"
+            ]
+        },
+        {
+            "id": "rosh_haayin",
+            "display": "Рош-ха-Аин",
+            "aliases": [
+                "rosh haayin",
+                "rosh ha ayin",
+                "рош ха аин",
+                "рош ха аине",
+                "ראש העין"
+            ]
+        },
+        {
+            "id": "sderot",
+            "display": "Сдерот",
+            "aliases": [
+                "sderot",
+                "сдерот",
+                "שדרות"
+            ]
+        },
+        {
+            "id": "tiberias",
+            "display": "Тверия",
+            "aliases": [
+                "tiberias",
+                "tveria",
+                "тверия",
+                "тверии",
+                "טבריה"
+            ]
+        },
+        {
+            "id": "hadera",
+            "display": "Хадера",
+            "aliases": [
+                "hadera",
+                "хадера",
+                "хадере",
+                "хадеры",
+                "хадеру",
+                "חדרה",
+                "hadera city center"
+            ]
+        },
+        {
+            "id": "hod_hasharon",
+            "display": "Ход-ха-Шарон",
+            "aliases": [
+                "hod hasharon",
+                "hod-hasharon",
+                "hod ha sharon",
+                "hod ha-sharon",
+                "ход ха шарон",
+                "ход ха шароне",
+                "הוד השרון"
+            ]
+        },
+        {
+            "id": "tzfat",
+            "display": "Цфат",
+            "aliases": [
+                "tzfat",
+                "tsfat",
+                "safed",
+                "цфат",
+                "צפת",
+                "safed (tsefat)",
+                "tsefat"
+            ]
+        },
+        {
+            "id": "shefa_amr",
+            "display": "Шфарам",
+            "aliases": [
+                "shefa amr",
+                "shefa-amr",
+                "shfaram",
+                "шефарам",
+                "шфарам",
+                "шфараме",
+                "שפרעם"
+            ]
+        },
+        {
+            "id": "eilat",
+            "display": "Эйлат",
+            "aliases": [
+                "eilat",
+                "эйлат",
+                "эйлате",
+                "אילת"
+            ]
+        },
+        {
+            "id": "yavne",
+            "display": "Явне",
+            "aliases": [
+                "yavne",
+                "явне",
+                "יבנה"
+            ]
+        },
+        {
+            "id": "harish",
+            "display": "Хариш",
+            "aliases": [
+                "harish",
+                "charish",
+                "хариш",
+                "харише",
+                "חריש"
+            ]
+        },
+        {
+            "id": "evron",
+            "display": "Эврон",
+            "aliases": [
+                "עברון",
+                "evron",
+                "ebron",
+                "эврон"
+            ]
+        },
+        {
+            "id": "saar",
+            "display": "Саар",
+            "aliases": [
+                "סער",
+                "sa ar",
+                "saar",
+                "саар"
+            ]
+        },
+        {
+            "id": "gesher_haziv",
+            "display": "Гешер-ха-Зив",
+            "aliases": [
+                "גשר הזיו",
+                "gesher haziv",
+                "gesher ha ziv",
+                "гешер ха зив",
+                "гешер-ха-зив"
+            ]
+        },
+        {
+            "id": "kabri",
+            "display": "Кабри",
+            "aliases": [
+                "כברי",
+                "kabri",
+                "kavri",
+                "кабри"
+            ]
+        },
+        {
+            "id": "lohamei_hagetaot",
+            "display": "Лохамей-ха-Гетаот",
+            "aliases": [
+                "לוחמי הגטאות",
+                "לוחמי הגיטאות",
+                "lohamei hagetaot",
+                "lohamei ha getaot",
+                "лохамей ха гетаот",
+                "лохамей-ха-гетаот"
+            ]
+        },
+        {
+            "id": "beit_haemek",
+            "display": "Бейт-ха-Эмек",
+            "aliases": [
+                "בית העמק",
+                "beit haemek",
+                "beit ha emek",
+                "bet haemeq",
+                "бейт ха эмек",
+                "бейт-ха-эмек"
+            ]
+        },
+        {
+            "id": "gaaton",
+            "display": "Гаатон",
+            "aliases": [
+                "געתון",
+                "ga aton",
+                "gaaton",
+                "гаатон"
+            ]
+        },
+        {
+            "id": "yehiam",
+            "display": "Йехиам",
+            "aliases": [
+                "יחיעם",
+                "yekhi am",
+                "yehiam",
+                "yehi am",
+                "йехиам",
+                "yekhi'am",
+                "yekhiam"
+            ]
+        },
+        {
+            "id": "matsuva",
+            "display": "Мацува",
+            "aliases": [
+                "מצובה",
+                "matsuva",
+                "matzuva",
+                "мацува"
+            ]
+        },
+        {
+            "id": "rosh_hanikra",
+            "display": "Рош-ха-Никра",
+            "aliases": [
+                "ראש הנקרה",
+                "כפר ראש הנקרה",
+                "kfar rosh hanikra",
+                "rosh hanikra",
+                "рош ха никра",
+                "рош-ха-никра"
+            ]
+        },
+        {
+            "id": "shomrat",
+            "display": "Шомрат",
+            "aliases": [
+                "שמרת",
+                "shomrat",
+                "шомрат"
+            ]
+        }
+    ]
+}

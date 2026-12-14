@@ -1,0 +1,15 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+*.session*
+*.log
+data/logs/
+data/locations/
+data/geocoder/
+.DS_Store
